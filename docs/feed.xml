@@ -6,6 +6,89 @@
   <itunes:author>Chris Remboldt</itunes:author><itunes:owner><itunes:name>Chris Remboldt</itunes:name><itunes:email>chris.remboldt@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://chrisremboldt.github.io/taste-daily/cover-v2.jpg"/><itunes:category text="Technology"/><itunes:explicit>true</itunes:explicit>
   <itunes:type>episodic</itunes:type><podcast:locked>yes</podcast:locked><podcast:guid>43f2a935-be38-5fbe-ae76-6ef42c8111a4</podcast:guid>
+  <item><title>We taste the superintelligence&#x27;s Black Friday haul, and none of the shoppers had hands</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-11-29.html</link><description><![CDATA[AI agents become the web's biggest customer over Black Friday, Starcloud's radiator for orbital data centers, a hall monitor for superintelligence, an app store inside a ham radio, and GTA III on a 1993 Atari Jaguar.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-11-29.html
+
+1. Agents become the web's main customer
+   https://x.com/twistartups/status/2126707693163294991
+2. Delusional prompts, and an Everest game for $1,160
+   https://x.com/poteto/status/2126754224843473374
+3. Starcloud's radiator for orbital data centers
+   https://x.com/alexisohanian/status/2126710207158108179
+4. tinygrad: a model that reads the GPU flight recorder
+   https://x.com/__tinygrad__/status/2126631779696026043
+5. KarenBench and the hall monitor for AI swarms
+   https://x.com/elonmusk/status/2126787897961648383
+6. The American Renaissance, mapped
+   https://x.com/TeslaLarry/status/2126345971642880309
+7. The Pentagon's eighth UAP release
+   https://x.com/FoxUSNews/status/2126647728411419030
+8. An app store inside an Icom radio
+   https://x.com/K3TripleR/status/2125992451873636375
+9. PebbleOS escapes onto e-ink readers
+   https://x.com/ericmigi/status/2126733767197024666
+10. GTA III on a 1993 Atari Jaguar
+   https://x.com/GustawMackay/status/2126612396059890111
+11. The electron that comes home: high-harmonic generation
+   https://x.com/mathelirium/status/2126746654133084635
+12. Attention Kmart shoppers
+   https://x.com/holyokehirsch/status/2126468370421723170
+13. Carlo Scarpa's Brion tomb
+   https://x.com/slowmiracle/status/2126483450517762146
+14. Michael Moschen's triangle
+   https://x.com/Rainmaker1973/status/2126903987987239008
+15. The Skyraider's first flight, 1945
+   https://x.com/aviationarchive/status/2126776689443127667
+
+Signals:
+- Benji Taylor floats an 'Undo refresh' for X; Naval asks to pin a list as his main feed ahead of For You: user-chosen feeds may get first-class status (low to medium).
+- Mexico will seek talks to set permission and frequency limits on SpaceX launches over its airspace after Starship debris reached Tamaulipas: launch cadence as diplomacy (medium on talks, low on relocation).
+- Soareverix trains a model to be aversive to broccoli as a mechanistic-interpretability testbed: hobby-scale model organisms for trained-in preferences (medium).
+- swyx, from Latent Space's episode with G2i's Gabe Greenberg: labs usually don't demand exclusivity on RL environments, hinting at shared training catalogs across labs (medium).
+- roon: Google's new model voice may be in a honeymoon like the Claude idiolect in early '26; model voice as fashion (low).]]></description><itunes:summary><![CDATA[AI agents become the web's biggest customer over Black Friday, Starcloud's radiator for orbital data centers, a hall monitor for superintelligence, an app store inside a ham radio, and GTA III on a 1993 Atari Jaguar.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-11-29.html
+
+1. Agents become the web's main customer
+   https://x.com/twistartups/status/2126707693163294991
+2. Delusional prompts, and an Everest game for $1,160
+   https://x.com/poteto/status/2126754224843473374
+3. Starcloud's radiator for orbital data centers
+   https://x.com/alexisohanian/status/2126710207158108179
+4. tinygrad: a model that reads the GPU flight recorder
+   https://x.com/__tinygrad__/status/2126631779696026043
+5. KarenBench and the hall monitor for AI swarms
+   https://x.com/elonmusk/status/2126787897961648383
+6. The American Renaissance, mapped
+   https://x.com/TeslaLarry/status/2126345971642880309
+7. The Pentagon's eighth UAP release
+   https://x.com/FoxUSNews/status/2126647728411419030
+8. An app store inside an Icom radio
+   https://x.com/K3TripleR/status/2125992451873636375
+9. PebbleOS escapes onto e-ink readers
+   https://x.com/ericmigi/status/2126733767197024666
+10. GTA III on a 1993 Atari Jaguar
+   https://x.com/GustawMackay/status/2126612396059890111
+11. The electron that comes home: high-harmonic generation
+   https://x.com/mathelirium/status/2126746654133084635
+12. Attention Kmart shoppers
+   https://x.com/holyokehirsch/status/2126468370421723170
+13. Carlo Scarpa's Brion tomb
+   https://x.com/slowmiracle/status/2126483450517762146
+14. Michael Moschen's triangle
+   https://x.com/Rainmaker1973/status/2126903987987239008
+15. The Skyraider's first flight, 1945
+   https://x.com/aviationarchive/status/2126776689443127667
+
+Signals:
+- Benji Taylor floats an 'Undo refresh' for X; Naval asks to pin a list as his main feed ahead of For You: user-chosen feeds may get first-class status (low to medium).
+- Mexico will seek talks to set permission and frequency limits on SpaceX launches over its airspace after Starship debris reached Tamaulipas: launch cadence as diplomacy (medium on talks, low on relocation).
+- Soareverix trains a model to be aversive to broccoli as a mechanistic-interpretability testbed: hobby-scale model organisms for trained-in preferences (medium).
+- swyx, from Latent Space's episode with G2i's Gabe Greenberg: labs usually don't demand exclusivity on RL environments, hinting at shared training catalogs across labs (medium).
+- roon: Google's new model voice may be in a honeymoon like the Claude idiolect in early '26; model voice as fashion (low).]]></itunes:summary><content:encoded><![CDATA[<p>AI agents become the web&#x27;s biggest customer over Black Friday, Starcloud&#x27;s radiator for orbital data centers, a hall monitor for superintelligence, an app store inside a ham radio, and GTA III on a 1993 Atari Jaguar.</p><p><a href="https://chrisremboldt.github.io/taste-daily/notes/2026-11-29.html">Full show notes: every story and Signal, with all links</a></p><ol><li><strong>Agents become the web&#x27;s main customer</strong> <a href="https://x.com/twistartups/status/2126707693163294991">@twistartups</a></li><li><strong>Delusional prompts, and an Everest game for $1,160</strong> <a href="https://x.com/poteto/status/2126754224843473374">@poteto</a></li><li><strong>Starcloud&#x27;s radiator for orbital data centers</strong> <a href="https://x.com/alexisohanian/status/2126710207158108179">@alexisohanian</a></li><li><strong>tinygrad: a model that reads the GPU flight recorder</strong> <a href="https://x.com/__tinygrad__/status/2126631779696026043">@__tinygrad__</a></li><li><strong>KarenBench and the hall monitor for AI swarms</strong> <a href="https://x.com/elonmusk/status/2126787897961648383">@elonmusk</a></li><li><strong>The American Renaissance, mapped</strong> <a href="https://x.com/TeslaLarry/status/2126345971642880309">@TeslaLarry</a></li><li><strong>The Pentagon&#x27;s eighth UAP release</strong> <a href="https://x.com/FoxUSNews/status/2126647728411419030">@FoxUSNews</a></li><li><strong>An app store inside an Icom radio</strong> <a href="https://x.com/K3TripleR/status/2125992451873636375">@K3TripleR</a></li><li><strong>PebbleOS escapes onto e-ink readers</strong> <a href="https://x.com/ericmigi/status/2126733767197024666">@ericmigi</a></li><li><strong>GTA III on a 1993 Atari Jaguar</strong> <a href="https://x.com/GustawMackay/status/2126612396059890111">@GustawMackay</a></li><li><strong>The electron that comes home: high-harmonic generation</strong> <a href="https://x.com/mathelirium/status/2126746654133084635">@mathelirium</a></li><li><strong>Attention Kmart shoppers</strong> <a href="https://x.com/holyokehirsch/status/2126468370421723170">@holyokehirsch</a></li><li><strong>Carlo Scarpa&#x27;s Brion tomb</strong> <a href="https://x.com/slowmiracle/status/2126483450517762146">@slowmiracle</a></li><li><strong>Michael Moschen&#x27;s triangle</strong> <a href="https://x.com/Rainmaker1973/status/2126903987987239008">@Rainmaker1973</a></li><li><strong>The Skyraider&#x27;s first flight, 1945</strong> <a href="https://x.com/aviationarchive/status/2126776689443127667">@aviationarchive</a></li></ol><p><strong>Signals</strong></p><ul><li>Benji Taylor floats an &#x27;Undo refresh&#x27; for X; Naval asks to pin a list as his main feed ahead of For You: user-chosen feeds may get first-class status (low to medium).</li><li>Mexico will seek talks to set permission and frequency limits on SpaceX launches over its airspace after Starship debris reached Tamaulipas: launch cadence as diplomacy (medium on talks, low on relocation).</li><li>Soareverix trains a model to be aversive to broccoli as a mechanistic-interpretability testbed: hobby-scale model organisms for trained-in preferences (medium).</li><li>swyx, from Latent Space&#x27;s episode with G2i&#x27;s Gabe Greenberg: labs usually don&#x27;t demand exclusivity on RL environments, hinting at shared training catalogs across labs (medium).</li><li>roon: Google&#x27;s new model voice may be in a honeymoon like the Claude idiolect in early &#x27;26; model voice as fashion (low).</li></ul>]]></content:encoded>
+   <enclosure url="https://audio.chrisremboldt.com/taste-daily-2026-11-29.mp3" length="29917979" type="audio/mpeg"/><guid isPermaLink="false">0ee61a20-c72f-5a99-ae50-250702ddd0c3</guid>
+   <pubDate>Sun, 29 Nov 2026 06:00:00 -0500</pubDate><itunes:duration>1869</itunes:duration><itunes:explicit>true</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
   <item><title>we taste the superintelligence&#x27;s pie, and are assured the break in the crust is purely theoretical</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-11-28.html</link><description><![CDATA[Scott Aaronson fields the RSA question at Thanksgiving dinner, Anthropic answers the sabotage storm, a hedge fund sizes Anthropic's own Claude habit, and Tom Mueller wants to bury a Starship on the Moon.
 
 Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-11-28.html
