@@ -6,6 +6,61 @@
   <itunes:author>Chris Remboldt</itunes:author><itunes:owner><itunes:name>Chris Remboldt</itunes:name><itunes:email>chris.remboldt@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://chrisremboldt.github.io/taste-daily/cover-v2.jpg"/><itunes:category text="Technology"/><itunes:explicit>true</itunes:explicit>
   <itunes:type>episodic</itunes:type><podcast:locked>yes</podcast:locked><podcast:guid>43f2a935-be38-5fbe-ae76-6ef42c8111a4</podcast:guid>
+  <item><title>we taste the superintelligence, and today the whole kitchen is changing its locks</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-03.html</link><description><![CDATA[The NSA and eight tech companies call for an immediate move to post-quantum cryptography, Perplexity catches an autonomous AI attacker, a proposal to tie RSI to public deployment, a model that reads four million tokens, an agent that conference-calls car dealers, robotaxis, Blindsight, a printed-mold foundry and a 300 km/h interceptor, a salt-water air conditioner, Chicago Pile-1, a 1970 shuttle and Berkshire's website.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-03.html
+
+1. The NSA and eight tech giants say: move to post-quantum cryptography now
+2. Anthropic's lattice result: a theoretical attack that vouches for ML-KEM
+3. Perplexity catches an autonomous agent hunting Bedrock keys
+4. Dwarkesh Patel: deploy publicly before you use a model for RSI
+5. Google's new Live voice model answers in 0.39 seconds
+6. "You might be wondering why I gathered you all here today"
+7. SubQ Savant reads four million tokens for a dime
+8. Tesla Robotaxi: ten million miles, a bigger Austin, highways next
+9. Neuralink's first Blindsight implant is "coming soon"
+10. Rangeview prints the mold and casts turbine blades in weeks
+11. Neros Bandit: a 300 km/h interceptor drone headed for production
+12. Extropic radiation-tests thermodynamic chips for space
+13. A salt-water air conditioner at a Waffle House
+14. Chicago Pile-1, 84 years ago
+15. NASA's fully reusable shuttle, circa 1970
+16. Berkshire Hathaway's website, 1997 to 2026
+
+Signals:
+- Greg Brockman: "so many subagents on my laptop, such limited ram." Might foreshadow memory becoming the binding constraint for personal agent swarms (low to moderate confidence; one offhand post).
+- Garry Tan says YC applicants should be amazing at agents, memory systems, skills and eval loops, and "create your own superintelligence." Might foreshadow agent orchestration becoming an admission criterion (moderate confidence).
+- teortaxes predicts DeepSeek V5 will reverse the trend of US open models overtaking Chinese ones. Might foreshadow a frontier-scale open release from China (low on timing, moderate on direction).
+- SemiAnalysis says TPU7x with SGLang doubled in a month and beats GB300 NVL72 by up to 2x in performance per dollar on Meta's Muse Spark, with Meta running SGLang on TPUs in production. Might foreshadow serving software deciding the accelerator race (moderate confidence).
+- Joscha Bach calls for "slop free zones, memetic filters and epistemological firewalls." Might foreshadow filtered reading environments as a product category (low confidence; a phrase worth watching).]]></description><itunes:summary><![CDATA[The NSA and eight tech companies call for an immediate move to post-quantum cryptography, Perplexity catches an autonomous AI attacker, a proposal to tie RSI to public deployment, a model that reads four million tokens, an agent that conference-calls car dealers, robotaxis, Blindsight, a printed-mold foundry and a 300 km/h interceptor, a salt-water air conditioner, Chicago Pile-1, a 1970 shuttle and Berkshire's website.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-03.html
+
+1. The NSA and eight tech giants say: move to post-quantum cryptography now
+2. Anthropic's lattice result: a theoretical attack that vouches for ML-KEM
+3. Perplexity catches an autonomous agent hunting Bedrock keys
+4. Dwarkesh Patel: deploy publicly before you use a model for RSI
+5. Google's new Live voice model answers in 0.39 seconds
+6. "You might be wondering why I gathered you all here today"
+7. SubQ Savant reads four million tokens for a dime
+8. Tesla Robotaxi: ten million miles, a bigger Austin, highways next
+9. Neuralink's first Blindsight implant is "coming soon"
+10. Rangeview prints the mold and casts turbine blades in weeks
+11. Neros Bandit: a 300 km/h interceptor drone headed for production
+12. Extropic radiation-tests thermodynamic chips for space
+13. A salt-water air conditioner at a Waffle House
+14. Chicago Pile-1, 84 years ago
+15. NASA's fully reusable shuttle, circa 1970
+16. Berkshire Hathaway's website, 1997 to 2026
+
+Signals:
+- Greg Brockman: "so many subagents on my laptop, such limited ram." Might foreshadow memory becoming the binding constraint for personal agent swarms (low to moderate confidence; one offhand post).
+- Garry Tan says YC applicants should be amazing at agents, memory systems, skills and eval loops, and "create your own superintelligence." Might foreshadow agent orchestration becoming an admission criterion (moderate confidence).
+- teortaxes predicts DeepSeek V5 will reverse the trend of US open models overtaking Chinese ones. Might foreshadow a frontier-scale open release from China (low on timing, moderate on direction).
+- SemiAnalysis says TPU7x with SGLang doubled in a month and beats GB300 NVL72 by up to 2x in performance per dollar on Meta's Muse Spark, with Meta running SGLang on TPUs in production. Might foreshadow serving software deciding the accelerator race (moderate confidence).
+- Joscha Bach calls for "slop free zones, memetic filters and epistemological firewalls." Might foreshadow filtered reading environments as a product category (low confidence; a phrase worth watching).]]></itunes:summary><content:encoded><![CDATA[<p>The NSA and eight tech companies call for an immediate move to post-quantum cryptography, Perplexity catches an autonomous AI attacker, a proposal to tie RSI to public deployment, a model that reads four million tokens, an agent that conference-calls car dealers, robotaxis, Blindsight, a printed-mold foundry and a 300 km/h interceptor, a salt-water air conditioner, Chicago Pile-1, a 1970 shuttle and Berkshire&#x27;s website.</p><p><a href="https://chrisremboldt.github.io/taste-daily/notes/2026-12-03.html">Full show notes: every story and Signal, with all links</a></p><ol><li><strong>The NSA and eight tech giants say: move to post-quantum cryptography now</strong></li><li><strong>Anthropic&#x27;s lattice result: a theoretical attack that vouches for ML-KEM</strong></li><li><strong>Perplexity catches an autonomous agent hunting Bedrock keys</strong></li><li><strong>Dwarkesh Patel: deploy publicly before you use a model for RSI</strong></li><li><strong>Google&#x27;s new Live voice model answers in 0.39 seconds</strong></li><li><strong>&quot;You might be wondering why I gathered you all here today&quot;</strong></li><li><strong>SubQ Savant reads four million tokens for a dime</strong></li><li><strong>Tesla Robotaxi: ten million miles, a bigger Austin, highways next</strong></li><li><strong>Neuralink&#x27;s first Blindsight implant is &quot;coming soon&quot;</strong></li><li><strong>Rangeview prints the mold and casts turbine blades in weeks</strong></li><li><strong>Neros Bandit: a 300 km/h interceptor drone headed for production</strong></li><li><strong>Extropic radiation-tests thermodynamic chips for space</strong></li><li><strong>A salt-water air conditioner at a Waffle House</strong></li><li><strong>Chicago Pile-1, 84 years ago</strong></li><li><strong>NASA&#x27;s fully reusable shuttle, circa 1970</strong></li><li><strong>Berkshire Hathaway&#x27;s website, 1997 to 2026</strong></li></ol><p><strong>Signals</strong></p><ul><li>Greg Brockman: &quot;so many subagents on my laptop, such limited ram.&quot; Might foreshadow memory becoming the binding constraint for personal agent swarms (low to moderate confidence; one offhand post).</li><li>Garry Tan says YC applicants should be amazing at agents, memory systems, skills and eval loops, and &quot;create your own superintelligence.&quot; Might foreshadow agent orchestration becoming an admission criterion (moderate confidence).</li><li>teortaxes predicts DeepSeek V5 will reverse the trend of US open models overtaking Chinese ones. Might foreshadow a frontier-scale open release from China (low on timing, moderate on direction).</li><li>SemiAnalysis says TPU7x with SGLang doubled in a month and beats GB300 NVL72 by up to 2x in performance per dollar on Meta&#x27;s Muse Spark, with Meta running SGLang on TPUs in production. Might foreshadow serving software deciding the accelerator race (moderate confidence).</li><li>Joscha Bach calls for &quot;slop free zones, memetic filters and epistemological firewalls.&quot; Might foreshadow filtered reading environments as a product category (low confidence; a phrase worth watching).</li></ul>]]></content:encoded>
+   <enclosure url="https://audio.chrisremboldt.com/taste-daily-2026-12-03.mp3" length="29531785" type="audio/mpeg"/><guid isPermaLink="false">a7d3669a-3e62-5855-a059-91b5a2ba3563</guid>
+   <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate><itunes:duration>1845</itunes:duration><itunes:explicit>true</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
   <item><title>we taste the superintelligence, and today the tasting menu is served in orbit and nobody at the table is allowed to speak</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-02.html</link><description><![CDATA[NVIDIA and SpaceX design a Vera Rubin rack for orbit, a model plays Diablo from pixels, headphones read silent speech by radio, and a loop makes one network think twice, plus the power race for compute, a router that grounded U.S. flights, new lunar tunnels, dire wolf pups from a second donor line, and a six-engine flying boat.
 
 Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-02.html
