@@ -6,6 +6,91 @@
   <itunes:author>Chris Remboldt</itunes:author><itunes:owner><itunes:name>Chris Remboldt</itunes:name><itunes:email>chris.remboldt@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://chrisremboldt.github.io/taste-daily/cover-v2.jpg"/><itunes:category text="Technology"/><itunes:explicit>true</itunes:explicit>
   <itunes:type>episodic</itunes:type><podcast:locked>yes</podcast:locked><podcast:guid>43f2a935-be38-5fbe-ae76-6ef42c8111a4</podcast:guid>
+  <item><title>We taste the superintelligence so you don&#x27;t have to, and today it ordered a five-thousand-satellite side salad.</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-04.html</link><description><![CDATA[Tesla trades the Cybertruck line for Cybercabs and unveils Texas-sized fabs, BAAJA becomes law as Cochise County weighs a SpaceX supercomputer campus, Saronic automates its shipyard, the post-quantum migration starts in public, MiniMax M4 and Qwen4, Google's Neon model and MedGemma 2, Cognition at $78B, agent instructions become code, intelligence as a resource, 120 New Glenn launches, Europa Clipper's last look home, a Minuteman silo lid, ten-cut wooden pliers and the kākāpō.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-04.html
+
+1. Tesla: five times the Cybercabs, ten times the profit
+   https://x.com/SawyerMerritt/status/2128602526966567139
+2. Terafab, a 100 GW solar fab and 122 million square feet in Texas
+   https://x.com/Tesla/status/2128606123565748272
+3. BAAJA is law, and Cochise County becomes the new front
+   https://x.com/isaiah_p_taylor/status/2128589619193119132
+4. Saronic automates the panel line at Port Alpha
+   https://x.com/Saronic/status/2128529189531713827
+5. Post-quantum, day two: the migration starts in public
+   https://x.com/levelsio/status/2128543707595153603
+6. MiniMax M4: a 2.74T model designed around scarce memory
+   https://x.com/SemiAnalysis_/status/2128614649809498580
+7. Qwen4-35B-A3B runs at home; DeepSeek may fence its frontier
+   https://x.com/ollama/status/2128693037203419444
+8. Google's Neon token curve and MedGemma 2
+   https://x.com/AravSrinivas/status/2128727663288426797
+9. Cognition raises $3B at $78B
+   https://x.com/cognition/status/2128555235354292489
+10. Agent instructions become code
+   https://x.com/poteto/status/2128593148456898836
+11. Intelligence as a resource
+   https://x.com/sebkrier/status/2128696808314405271
+12. Amazon orders 120 New Glenn launches
+   https://x.com/blueorigin/status/2128441688838320132
+13. Europa Clipper's last look home
+   https://x.com/NASA/status/2128596701346767117
+14. A Minuteman silo lid, 1965
+   https://x.com/atomicarchive/status/2128573745988329762
+15. Wooden pliers in ten cuts
+   https://x.com/Rainmaker1973/status/2128544794779570539
+16. The kākāpō's record year
+   https://x.com/Rainmaker1973/status/2128462251107725764
+
+Signals:
+- Lucas Beyer (giffmana) publicly flips to pro-simulation for general robots now that coding agents are good at 3D. Might foreshadow agent-built simulated worlds as the main robot training source (moderate confidence on direction).
+- Ethan Mollick: every interaction will be recorded by new devices, and models can now sort it. Might foreshadow ambient-recording products and new etiquette (high confidence on devices, low on norms).
+- Nexuist: "A local large language model is like an AR-15 for the mind." Might foreshadow open-weights debates framed as individual liberty (low confidence; the framing travels).
+- A report that OpenAI's annualized revenue sat near $50B for two months, below its internal outlook. Might foreshadow revenue spreading across more labs and sharper price competition (moderate confidence; one reported metric).]]></description><itunes:summary><![CDATA[Tesla trades the Cybertruck line for Cybercabs and unveils Texas-sized fabs, BAAJA becomes law as Cochise County weighs a SpaceX supercomputer campus, Saronic automates its shipyard, the post-quantum migration starts in public, MiniMax M4 and Qwen4, Google's Neon model and MedGemma 2, Cognition at $78B, agent instructions become code, intelligence as a resource, 120 New Glenn launches, Europa Clipper's last look home, a Minuteman silo lid, ten-cut wooden pliers and the kākāpō.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-04.html
+
+1. Tesla: five times the Cybercabs, ten times the profit
+   https://x.com/SawyerMerritt/status/2128602526966567139
+2. Terafab, a 100 GW solar fab and 122 million square feet in Texas
+   https://x.com/Tesla/status/2128606123565748272
+3. BAAJA is law, and Cochise County becomes the new front
+   https://x.com/isaiah_p_taylor/status/2128589619193119132
+4. Saronic automates the panel line at Port Alpha
+   https://x.com/Saronic/status/2128529189531713827
+5. Post-quantum, day two: the migration starts in public
+   https://x.com/levelsio/status/2128543707595153603
+6. MiniMax M4: a 2.74T model designed around scarce memory
+   https://x.com/SemiAnalysis_/status/2128614649809498580
+7. Qwen4-35B-A3B runs at home; DeepSeek may fence its frontier
+   https://x.com/ollama/status/2128693037203419444
+8. Google's Neon token curve and MedGemma 2
+   https://x.com/AravSrinivas/status/2128727663288426797
+9. Cognition raises $3B at $78B
+   https://x.com/cognition/status/2128555235354292489
+10. Agent instructions become code
+   https://x.com/poteto/status/2128593148456898836
+11. Intelligence as a resource
+   https://x.com/sebkrier/status/2128696808314405271
+12. Amazon orders 120 New Glenn launches
+   https://x.com/blueorigin/status/2128441688838320132
+13. Europa Clipper's last look home
+   https://x.com/NASA/status/2128596701346767117
+14. A Minuteman silo lid, 1965
+   https://x.com/atomicarchive/status/2128573745988329762
+15. Wooden pliers in ten cuts
+   https://x.com/Rainmaker1973/status/2128544794779570539
+16. The kākāpō's record year
+   https://x.com/Rainmaker1973/status/2128462251107725764
+
+Signals:
+- Lucas Beyer (giffmana) publicly flips to pro-simulation for general robots now that coding agents are good at 3D. Might foreshadow agent-built simulated worlds as the main robot training source (moderate confidence on direction).
+- Ethan Mollick: every interaction will be recorded by new devices, and models can now sort it. Might foreshadow ambient-recording products and new etiquette (high confidence on devices, low on norms).
+- Nexuist: "A local large language model is like an AR-15 for the mind." Might foreshadow open-weights debates framed as individual liberty (low confidence; the framing travels).
+- A report that OpenAI's annualized revenue sat near $50B for two months, below its internal outlook. Might foreshadow revenue spreading across more labs and sharper price competition (moderate confidence; one reported metric).]]></itunes:summary><content:encoded><![CDATA[<p>Tesla trades the Cybertruck line for Cybercabs and unveils Texas-sized fabs, BAAJA becomes law as Cochise County weighs a SpaceX supercomputer campus, Saronic automates its shipyard, the post-quantum migration starts in public, MiniMax M4 and Qwen4, Google&#x27;s Neon model and MedGemma 2, Cognition at $78B, agent instructions become code, intelligence as a resource, 120 New Glenn launches, Europa Clipper&#x27;s last look home, a Minuteman silo lid, ten-cut wooden pliers and the kākāpō.</p><p><a href="https://chrisremboldt.github.io/taste-daily/notes/2026-12-04.html">Full show notes: every story and Signal, with all links</a></p><ol><li><strong>Tesla: five times the Cybercabs, ten times the profit</strong> <a href="https://x.com/SawyerMerritt/status/2128602526966567139">@SawyerMerritt</a></li><li><strong>Terafab, a 100 GW solar fab and 122 million square feet in Texas</strong> <a href="https://x.com/Tesla/status/2128606123565748272">@Tesla</a></li><li><strong>BAAJA is law, and Cochise County becomes the new front</strong> <a href="https://x.com/isaiah_p_taylor/status/2128589619193119132">@isaiah_p_taylor</a></li><li><strong>Saronic automates the panel line at Port Alpha</strong> <a href="https://x.com/Saronic/status/2128529189531713827">@Saronic</a></li><li><strong>Post-quantum, day two: the migration starts in public</strong> <a href="https://x.com/levelsio/status/2128543707595153603">@levelsio</a></li><li><strong>MiniMax M4: a 2.74T model designed around scarce memory</strong> <a href="https://x.com/SemiAnalysis_/status/2128614649809498580">@SemiAnalysis_</a></li><li><strong>Qwen4-35B-A3B runs at home; DeepSeek may fence its frontier</strong> <a href="https://x.com/ollama/status/2128693037203419444">@ollama</a></li><li><strong>Google&#x27;s Neon token curve and MedGemma 2</strong> <a href="https://x.com/AravSrinivas/status/2128727663288426797">@AravSrinivas</a></li><li><strong>Cognition raises $3B at $78B</strong> <a href="https://x.com/cognition/status/2128555235354292489">@cognition</a></li><li><strong>Agent instructions become code</strong> <a href="https://x.com/poteto/status/2128593148456898836">@poteto</a></li><li><strong>Intelligence as a resource</strong> <a href="https://x.com/sebkrier/status/2128696808314405271">@sebkrier</a></li><li><strong>Amazon orders 120 New Glenn launches</strong> <a href="https://x.com/blueorigin/status/2128441688838320132">@blueorigin</a></li><li><strong>Europa Clipper&#x27;s last look home</strong> <a href="https://x.com/NASA/status/2128596701346767117">@NASA</a></li><li><strong>A Minuteman silo lid, 1965</strong> <a href="https://x.com/atomicarchive/status/2128573745988329762">@atomicarchive</a></li><li><strong>Wooden pliers in ten cuts</strong> <a href="https://x.com/Rainmaker1973/status/2128544794779570539">@Rainmaker1973</a></li><li><strong>The kākāpō&#x27;s record year</strong> <a href="https://x.com/Rainmaker1973/status/2128462251107725764">@Rainmaker1973</a></li></ol><p><strong>Signals</strong></p><ul><li>Lucas Beyer (giffmana) publicly flips to pro-simulation for general robots now that coding agents are good at 3D. Might foreshadow agent-built simulated worlds as the main robot training source (moderate confidence on direction).</li><li>Ethan Mollick: every interaction will be recorded by new devices, and models can now sort it. Might foreshadow ambient-recording products and new etiquette (high confidence on devices, low on norms).</li><li>Nexuist: &quot;A local large language model is like an AR-15 for the mind.&quot; Might foreshadow open-weights debates framed as individual liberty (low confidence; the framing travels).</li><li>A report that OpenAI&#x27;s annualized revenue sat near $50B for two months, below its internal outlook. Might foreshadow revenue spreading across more labs and sharper price competition (moderate confidence; one reported metric).</li></ul>]]></content:encoded>
+   <enclosure url="https://audio.chrisremboldt.com/taste-daily-2026-12-04.mp3" length="29693953" type="audio/mpeg"/><guid isPermaLink="false">2e9f87cd-5124-57c2-bc2f-43ed2af03177</guid>
+   <pubDate>Fri, 04 Dec 2026 06:00:00 -0500</pubDate><itunes:duration>1855</itunes:duration><itunes:explicit>true</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
   <item><title>we taste the superintelligence, and today the whole kitchen is changing its locks</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-03.html</link><description><![CDATA[The NSA and eight tech companies call for an immediate move to post-quantum cryptography, Perplexity catches an autonomous AI attacker, a proposal to tie RSI to public deployment, a model that reads four million tokens, an agent that conference-calls car dealers, robotaxis, Blindsight, a printed-mold foundry and a 300 km/h interceptor, a salt-water air conditioner, Chicago Pile-1, a 1970 shuttle and Berkshire's website.
 
 Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-03.html
