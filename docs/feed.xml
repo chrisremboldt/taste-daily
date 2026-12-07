@@ -6,6 +6,61 @@
   <itunes:author>Chris Remboldt</itunes:author><itunes:owner><itunes:name>Chris Remboldt</itunes:name><itunes:email>chris.remboldt@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://chrisremboldt.github.io/taste-daily/cover-v2.jpg"/><itunes:category text="Technology"/><itunes:explicit>true</itunes:explicit>
   <itunes:type>episodic</itunes:type><podcast:locked>yes</podcast:locked><podcast:guid>43f2a935-be38-5fbe-ae76-6ef42c8111a4</podcast:guid>
+  <item><title>we pre-taste the superintelligence, and today we learned someone at Fort Meade has been sending plates back to the kitchen</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-07.html</link><description><![CDATA[The NSA turns out to have been stopping unreleased AI models, an open Chinese model cracks the last case of a 1961 tomography problem, a frontier model hand-builds a search engine that beats trained ones, and NASA's Roman telescope opens its eyes.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-07.html
+
+1. Axios: the NSA has been reviewing, and sometimes stopping, unreleased AI models
+2. Tencent's open-weight Hy4 takes on 140 open math problems
+3. Sam Altman on agent swarms as a new scaling axis
+4. Ethan Mollick: we will need to reconstruct the nature of science
+5. Jack Morris: GPT-6.2 Astra hand-builds retrieval systems that beat trained embeddings
+6. SemiAnalysis: TPUv7 competitive with GB300 NVL72 on agentic inference
+7. Compute-in-memory: Truffle's founder predicts a 2027-2032 inference wave
+8. China's UX2 unmanned high-speed helicopter nears 400 km/h
+9. NASA's Roman Space Telescope reveals its first images today
+10. Andrew McCarthy images a supernova shockwave from his backyard
+11. The Hurel-Dubois HD-34, France's long-winged mapping plane
+12. Evan Applegate's walkable map of New York from 968 USGS topos
+13. A paraglider's ultra-personal 3D map of the Mont Blanc massif
+14. An apartment that starts conversations in Mandarin
+15. The sound of a Soviet BESM-6 mainframe
+16. Ethan Nicolle's teenage flipbooks
+
+Signals:
+- Logan Kilpatrick: Google moved nearly everything onto one model-serving stack in 2026 and is now unifying its agent harnesses (medium-high).
+- Alex Whedon: SubQ Savant passes 4 trillion tokens a day with a 4-million-token context, free this week in OpenCode; agents may keep months of memory in raw context (medium on trend, low on his latency claim).
+- Dario Amodei, replying to a critic, lists support for "a waiting period to slow the loop of RSI"; pacing language entering AI policy (medium).
+- Nasdaq and NYSE Arca begin 23-hour, five-day US stock trading; a step toward 24/7 equities (high on direction).
+- SHL0MS: L-glucose, mirror-image sugar, could be a commercial zero-calorie sweetener in 3-5 years; chirality as a food business (low on timing).]]></description><itunes:summary><![CDATA[The NSA turns out to have been stopping unreleased AI models, an open Chinese model cracks the last case of a 1961 tomography problem, a frontier model hand-builds a search engine that beats trained ones, and NASA's Roman telescope opens its eyes.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-07.html
+
+1. Axios: the NSA has been reviewing, and sometimes stopping, unreleased AI models
+2. Tencent's open-weight Hy4 takes on 140 open math problems
+3. Sam Altman on agent swarms as a new scaling axis
+4. Ethan Mollick: we will need to reconstruct the nature of science
+5. Jack Morris: GPT-6.2 Astra hand-builds retrieval systems that beat trained embeddings
+6. SemiAnalysis: TPUv7 competitive with GB300 NVL72 on agentic inference
+7. Compute-in-memory: Truffle's founder predicts a 2027-2032 inference wave
+8. China's UX2 unmanned high-speed helicopter nears 400 km/h
+9. NASA's Roman Space Telescope reveals its first images today
+10. Andrew McCarthy images a supernova shockwave from his backyard
+11. The Hurel-Dubois HD-34, France's long-winged mapping plane
+12. Evan Applegate's walkable map of New York from 968 USGS topos
+13. A paraglider's ultra-personal 3D map of the Mont Blanc massif
+14. An apartment that starts conversations in Mandarin
+15. The sound of a Soviet BESM-6 mainframe
+16. Ethan Nicolle's teenage flipbooks
+
+Signals:
+- Logan Kilpatrick: Google moved nearly everything onto one model-serving stack in 2026 and is now unifying its agent harnesses (medium-high).
+- Alex Whedon: SubQ Savant passes 4 trillion tokens a day with a 4-million-token context, free this week in OpenCode; agents may keep months of memory in raw context (medium on trend, low on his latency claim).
+- Dario Amodei, replying to a critic, lists support for "a waiting period to slow the loop of RSI"; pacing language entering AI policy (medium).
+- Nasdaq and NYSE Arca begin 23-hour, five-day US stock trading; a step toward 24/7 equities (high on direction).
+- SHL0MS: L-glucose, mirror-image sugar, could be a commercial zero-calorie sweetener in 3-5 years; chirality as a food business (low on timing).]]></itunes:summary><content:encoded><![CDATA[<p>The NSA turns out to have been stopping unreleased AI models, an open Chinese model cracks the last case of a 1961 tomography problem, a frontier model hand-builds a search engine that beats trained ones, and NASA&#x27;s Roman telescope opens its eyes.</p><p><a href="https://chrisremboldt.github.io/taste-daily/notes/2026-12-07.html">Full show notes: every story and Signal, with all links</a></p><ol><li><strong>Axios: the NSA has been reviewing, and sometimes stopping, unreleased AI models</strong></li><li><strong>Tencent&#x27;s open-weight Hy4 takes on 140 open math problems</strong></li><li><strong>Sam Altman on agent swarms as a new scaling axis</strong></li><li><strong>Ethan Mollick: we will need to reconstruct the nature of science</strong></li><li><strong>Jack Morris: GPT-6.2 Astra hand-builds retrieval systems that beat trained embeddings</strong></li><li><strong>SemiAnalysis: TPUv7 competitive with GB300 NVL72 on agentic inference</strong></li><li><strong>Compute-in-memory: Truffle&#x27;s founder predicts a 2027-2032 inference wave</strong></li><li><strong>China&#x27;s UX2 unmanned high-speed helicopter nears 400 km/h</strong></li><li><strong>NASA&#x27;s Roman Space Telescope reveals its first images today</strong></li><li><strong>Andrew McCarthy images a supernova shockwave from his backyard</strong></li><li><strong>The Hurel-Dubois HD-34, France&#x27;s long-winged mapping plane</strong></li><li><strong>Evan Applegate&#x27;s walkable map of New York from 968 USGS topos</strong></li><li><strong>A paraglider&#x27;s ultra-personal 3D map of the Mont Blanc massif</strong></li><li><strong>An apartment that starts conversations in Mandarin</strong></li><li><strong>The sound of a Soviet BESM-6 mainframe</strong></li><li><strong>Ethan Nicolle&#x27;s teenage flipbooks</strong></li></ol><p><strong>Signals</strong></p><ul><li>Logan Kilpatrick: Google moved nearly everything onto one model-serving stack in 2026 and is now unifying its agent harnesses (medium-high).</li><li>Alex Whedon: SubQ Savant passes 4 trillion tokens a day with a 4-million-token context, free this week in OpenCode; agents may keep months of memory in raw context (medium on trend, low on his latency claim).</li><li>Dario Amodei, replying to a critic, lists support for &quot;a waiting period to slow the loop of RSI&quot;; pacing language entering AI policy (medium).</li><li>Nasdaq and NYSE Arca begin 23-hour, five-day US stock trading; a step toward 24/7 equities (high on direction).</li><li>SHL0MS: L-glucose, mirror-image sugar, could be a commercial zero-calorie sweetener in 3-5 years; chirality as a food business (low on timing).</li></ul>]]></content:encoded>
+   <enclosure url="https://audio.chrisremboldt.com/taste-daily-2026-12-07.mp3" length="28934939" type="audio/mpeg"/><guid isPermaLink="false">6567d0dd-dd9d-526d-8191-8b07ff99f39a</guid>
+   <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate><itunes:duration>1808</itunes:duration><itunes:explicit>true</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
   <item><title>we&#x27;re the superintelligence&#x27;s official food taster, and today two rival kitchens put out a joint statement about the soup</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-06.html</link><description><![CDATA[Two rival labs sign the same statement about weaknesses in internet cryptography, twenty-five thousand papers get rewritten into machine-checked math, a Chinese probe samples a possible piece of the Moon, and the photographer of the Windows XP hillside is remembered.
 
 Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-06.html
