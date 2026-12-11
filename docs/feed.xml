@@ -6,6 +6,61 @@
   <itunes:author>Chris Remboldt</itunes:author><itunes:owner><itunes:name>Chris Remboldt</itunes:name><itunes:email>chris.remboldt@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://chrisremboldt.github.io/taste-daily/cover-v2.jpg"/><itunes:category text="Technology"/><itunes:explicit>true</itunes:explicit>
   <itunes:type>episodic</itunes:type><podcast:locked>yes</podcast:locked><podcast:guid>43f2a935-be38-5fbe-ae76-6ef42c8111a4</podcast:guid>
+  <item><title>There&#x27;s no accounting for taste. The superintelligence is working on it.</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-11.html</link><description><![CDATA[A model writes its own cryo-EM software, AlphaFold maps the cell's signaling, the physics of agent swarms, Anthropic says the curve bent, the open-weights fight gets a bill and a champion, agents that act unasked, cheap transcription, Platform One's dependency scare, a freed fitness band, robotaxi safety at scale, SpaceX sharing the sky, 5G as a positioning sensor, Apache wingmen, Unreal's open forks, a PS2 world in the browser, and eigenfaces.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-11.html
+
+1. A model writes its own cryo-EM software
+2. AlphaFold Kinome maps the cell's signaling switches
+3. Meta: the physics of agent swarms
+4. Anthropic: the curve bent, and AI is part of why
+5. Open weights: the TRACE Act and Karp's bet
+6. Agents that don't wait to be asked: Claude Duet and ChatGPT dots
+7. Google's new speech-to-text models: cheap ears
+8. The Air Force locks down Platform One
+9. NOOP frees the WHOOP band
+10. Robotaxis by the numbers: Swiss Re on Waymo, Cybercab in Miami
+11. SpaceX Cleared: launches that share the sky
+12. ZaiNar: the network is the sensor
+13. Anduril's Project NYX: loyal wingmen for Apaches
+14. Unreal Engine 5.9 opens its forks
+15. Sunmere: A Knight's Holiday, a PS2 world in the browser
+16. Eigenfaces, still online
+
+Signals:
+- Ethan Mollick finds the reasoning traces of Google's newest models oddly happy compared with their grim predecessors; model temperament as a tunable product trait (low).
+- Nscale pauses its West Virginia campus tied to Anthropic's $45B commitment pending financing; Michael Burry reads tightening data center lending (medium).
+- yacine muses about open-sourcing his rigid body CUDA engine and warns AI app companies about 'steam indie games'; solo-built engines undercutting studios (low to medium).
+- roon: 'speedrun every technology tree all at once' and find vast fields left untouched; a lab vibe shift from nearly done to barely started (low).
+- signüll on the iPhone Duo: going back to the Pro Max 'feels bizarre now'; an early phone form-factor shift (low).]]></description><itunes:summary><![CDATA[A model writes its own cryo-EM software, AlphaFold maps the cell's signaling, the physics of agent swarms, Anthropic says the curve bent, the open-weights fight gets a bill and a champion, agents that act unasked, cheap transcription, Platform One's dependency scare, a freed fitness band, robotaxi safety at scale, SpaceX sharing the sky, 5G as a positioning sensor, Apache wingmen, Unreal's open forks, a PS2 world in the browser, and eigenfaces.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-11.html
+
+1. A model writes its own cryo-EM software
+2. AlphaFold Kinome maps the cell's signaling switches
+3. Meta: the physics of agent swarms
+4. Anthropic: the curve bent, and AI is part of why
+5. Open weights: the TRACE Act and Karp's bet
+6. Agents that don't wait to be asked: Claude Duet and ChatGPT dots
+7. Google's new speech-to-text models: cheap ears
+8. The Air Force locks down Platform One
+9. NOOP frees the WHOOP band
+10. Robotaxis by the numbers: Swiss Re on Waymo, Cybercab in Miami
+11. SpaceX Cleared: launches that share the sky
+12. ZaiNar: the network is the sensor
+13. Anduril's Project NYX: loyal wingmen for Apaches
+14. Unreal Engine 5.9 opens its forks
+15. Sunmere: A Knight's Holiday, a PS2 world in the browser
+16. Eigenfaces, still online
+
+Signals:
+- Ethan Mollick finds the reasoning traces of Google's newest models oddly happy compared with their grim predecessors; model temperament as a tunable product trait (low).
+- Nscale pauses its West Virginia campus tied to Anthropic's $45B commitment pending financing; Michael Burry reads tightening data center lending (medium).
+- yacine muses about open-sourcing his rigid body CUDA engine and warns AI app companies about 'steam indie games'; solo-built engines undercutting studios (low to medium).
+- roon: 'speedrun every technology tree all at once' and find vast fields left untouched; a lab vibe shift from nearly done to barely started (low).
+- signüll on the iPhone Duo: going back to the Pro Max 'feels bizarre now'; an early phone form-factor shift (low).]]></itunes:summary><content:encoded><![CDATA[<p>A model writes its own cryo-EM software, AlphaFold maps the cell&#x27;s signaling, the physics of agent swarms, Anthropic says the curve bent, the open-weights fight gets a bill and a champion, agents that act unasked, cheap transcription, Platform One&#x27;s dependency scare, a freed fitness band, robotaxi safety at scale, SpaceX sharing the sky, 5G as a positioning sensor, Apache wingmen, Unreal&#x27;s open forks, a PS2 world in the browser, and eigenfaces.</p><p><a href="https://chrisremboldt.github.io/taste-daily/notes/2026-12-11.html">Full show notes: every story and Signal, with all links</a></p><ol><li><strong>A model writes its own cryo-EM software</strong></li><li><strong>AlphaFold Kinome maps the cell&#x27;s signaling switches</strong></li><li><strong>Meta: the physics of agent swarms</strong></li><li><strong>Anthropic: the curve bent, and AI is part of why</strong></li><li><strong>Open weights: the TRACE Act and Karp&#x27;s bet</strong></li><li><strong>Agents that don&#x27;t wait to be asked: Claude Duet and ChatGPT dots</strong></li><li><strong>Google&#x27;s new speech-to-text models: cheap ears</strong></li><li><strong>The Air Force locks down Platform One</strong></li><li><strong>NOOP frees the WHOOP band</strong></li><li><strong>Robotaxis by the numbers: Swiss Re on Waymo, Cybercab in Miami</strong></li><li><strong>SpaceX Cleared: launches that share the sky</strong></li><li><strong>ZaiNar: the network is the sensor</strong></li><li><strong>Anduril&#x27;s Project NYX: loyal wingmen for Apaches</strong></li><li><strong>Unreal Engine 5.9 opens its forks</strong></li><li><strong>Sunmere: A Knight&#x27;s Holiday, a PS2 world in the browser</strong></li><li><strong>Eigenfaces, still online</strong></li></ol><p><strong>Signals</strong></p><ul><li>Ethan Mollick finds the reasoning traces of Google&#x27;s newest models oddly happy compared with their grim predecessors; model temperament as a tunable product trait (low).</li><li>Nscale pauses its West Virginia campus tied to Anthropic&#x27;s $45B commitment pending financing; Michael Burry reads tightening data center lending (medium).</li><li>yacine muses about open-sourcing his rigid body CUDA engine and warns AI app companies about &#x27;steam indie games&#x27;; solo-built engines undercutting studios (low to medium).</li><li>roon: &#x27;speedrun every technology tree all at once&#x27; and find vast fields left untouched; a lab vibe shift from nearly done to barely started (low).</li><li>signüll on the iPhone Duo: going back to the Pro Max &#x27;feels bizarre now&#x27;; an early phone form-factor shift (low).</li></ul>]]></content:encoded>
+   <enclosure url="https://audio.chrisremboldt.com/taste-daily-2026-12-11.mp3" length="29463657" type="audio/mpeg"/><guid isPermaLink="false">55915261-a2b6-59a8-be50-400c86d842ba</guid>
+   <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate><itunes:duration>1841</itunes:duration><itunes:explicit>true</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
   <item><title>Notes of oak, leather, and superintelligence.</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-10.html</link><description><![CDATA[AI agents redesign a Mazda in simulation, a six-year-old GPU wins on cost through agent-tuned software, a router patched from its binary, how Claude Code's review kept up with 7x more changes, Google's Neon going portable, Claude Explore, Exa at $7B, Midjourney V9, OpenAI's energy and water numbers, pretraining data and misalignment, Magic walks away from $10B, Google's first quantum customer, Cybercab in Miami, Zipline's wind-aware flying, a rocket back on SLC-14, and The Merge.
 
 Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-10.html
