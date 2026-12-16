@@ -6,6 +6,61 @@
   <itunes:author>Chris Remboldt</itunes:author><itunes:owner><itunes:name>Chris Remboldt</itunes:name><itunes:email>chris.remboldt@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://chrisremboldt.github.io/taste-daily/cover-v2.jpg"/><itunes:category text="Technology"/><itunes:explicit>true</itunes:explicit>
   <itunes:type>episodic</itunes:type><podcast:locked>yes</podcast:locked><podcast:guid>43f2a935-be38-5fbe-ae76-6ef42c8111a4</podcast:guid>
+  <item><title>In matters of taste, superintelligence gets one vote.</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-16.html</link><description><![CDATA[An AI that reassembles shredded paper, 43,000 agents at one lab, OpenAI's Jalapeño posting about 17x Rubin per megawatt, exploits that rewrite themselves mid-attack, billing proved correct in Lean, a living-neuron implant for Parkinson's, the first multi-cancer blood test, Europe's nod for Tesla's supervised driving, fleets of drones under one operator, the launch crunch, Mac minis from Houston, and Varda's first capsule in the Smithsonian.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-16.html
+
+1. GPT-6.3 Astra reassembles cross-cut shredded documents
+2. Anthropic: 43,000 agents, 5,300 people
+3. OpenAI's Jalapeño chip: ~17x Vera Rubin per megawatt on agent workloads
+4. Dynamic weird machine programming: GPT-6 Cyber adapts an exploit while it runs
+5. Replit rebuilds billing and proves the math in Lean
+6. Machine-checked math: a binary-field discrete log claim and a Lean proof of Doro's conjecture (finite case)
+7. Outerport rebuilds a lost high-school robot from photos
+8. Google DeepMind's new music model you can edit like code
+9. Science Corp picks Parkinson's for its living-neuron brain implant
+10. FDA approves Galleri, the first multi-cancer blood test
+11. EU member states back Tesla Assisted Driving, 22-0
+12. One operator, a whole fleet: Pentagon picks SpaceX, Anduril, Palantir; Saronic's Marauder sails
+13. Hermeus lands DIU's largest-ever contract: $1.15B
+14. The West's launch crunch, and who's moving to fill it
+15. Mac mini final assembly starts in Houston
+16. Varda's W-1 capsule goes to the Smithsonian
+
+Signals:
+- Eric Ho (Goodfire): chain-of-thought monitorability near zero in 2027 as RL length penalties and looped models compress reasoning. Oversight shifting to weights and activations (medium).
+- CERN opens its KiCad component libraries under a permissive license. Open circuit design becoming the institutional default, and clean parts data for board-layout agents (high on direction).
+- Alan Waxman (Sixth Street): ~$200B of AI chips idle in warehouses waiting on power and buildings. Power as the binding constraint; financing around idle silicon (low on the number, high on direction).
+- House passes the Supersonic Aviation Modernization Act by voice vote; FAA to set a noise-based supersonic standard within two years. Overland supersonic coming back (medium-high that it becomes law).
+- Blue Origin patent shows Starliner on New Glenn with a stowed cargo module. A possible second ride for Starliner as Atlas V retires (low).]]></description><itunes:summary><![CDATA[An AI that reassembles shredded paper, 43,000 agents at one lab, OpenAI's Jalapeño posting about 17x Rubin per megawatt, exploits that rewrite themselves mid-attack, billing proved correct in Lean, a living-neuron implant for Parkinson's, the first multi-cancer blood test, Europe's nod for Tesla's supervised driving, fleets of drones under one operator, the launch crunch, Mac minis from Houston, and Varda's first capsule in the Smithsonian.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-16.html
+
+1. GPT-6.3 Astra reassembles cross-cut shredded documents
+2. Anthropic: 43,000 agents, 5,300 people
+3. OpenAI's Jalapeño chip: ~17x Vera Rubin per megawatt on agent workloads
+4. Dynamic weird machine programming: GPT-6 Cyber adapts an exploit while it runs
+5. Replit rebuilds billing and proves the math in Lean
+6. Machine-checked math: a binary-field discrete log claim and a Lean proof of Doro's conjecture (finite case)
+7. Outerport rebuilds a lost high-school robot from photos
+8. Google DeepMind's new music model you can edit like code
+9. Science Corp picks Parkinson's for its living-neuron brain implant
+10. FDA approves Galleri, the first multi-cancer blood test
+11. EU member states back Tesla Assisted Driving, 22-0
+12. One operator, a whole fleet: Pentagon picks SpaceX, Anduril, Palantir; Saronic's Marauder sails
+13. Hermeus lands DIU's largest-ever contract: $1.15B
+14. The West's launch crunch, and who's moving to fill it
+15. Mac mini final assembly starts in Houston
+16. Varda's W-1 capsule goes to the Smithsonian
+
+Signals:
+- Eric Ho (Goodfire): chain-of-thought monitorability near zero in 2027 as RL length penalties and looped models compress reasoning. Oversight shifting to weights and activations (medium).
+- CERN opens its KiCad component libraries under a permissive license. Open circuit design becoming the institutional default, and clean parts data for board-layout agents (high on direction).
+- Alan Waxman (Sixth Street): ~$200B of AI chips idle in warehouses waiting on power and buildings. Power as the binding constraint; financing around idle silicon (low on the number, high on direction).
+- House passes the Supersonic Aviation Modernization Act by voice vote; FAA to set a noise-based supersonic standard within two years. Overland supersonic coming back (medium-high that it becomes law).
+- Blue Origin patent shows Starliner on New Glenn with a stowed cargo module. A possible second ride for Starliner as Atlas V retires (low).]]></itunes:summary><content:encoded><![CDATA[<p>An AI that reassembles shredded paper, 43,000 agents at one lab, OpenAI&#x27;s Jalapeño posting about 17x Rubin per megawatt, exploits that rewrite themselves mid-attack, billing proved correct in Lean, a living-neuron implant for Parkinson&#x27;s, the first multi-cancer blood test, Europe&#x27;s nod for Tesla&#x27;s supervised driving, fleets of drones under one operator, the launch crunch, Mac minis from Houston, and Varda&#x27;s first capsule in the Smithsonian.</p><p><a href="https://chrisremboldt.github.io/taste-daily/notes/2026-12-16.html">Full show notes: every story and Signal, with all links</a></p><ol><li><strong>GPT-6.3 Astra reassembles cross-cut shredded documents</strong></li><li><strong>Anthropic: 43,000 agents, 5,300 people</strong></li><li><strong>OpenAI&#x27;s Jalapeño chip: ~17x Vera Rubin per megawatt on agent workloads</strong></li><li><strong>Dynamic weird machine programming: GPT-6 Cyber adapts an exploit while it runs</strong></li><li><strong>Replit rebuilds billing and proves the math in Lean</strong></li><li><strong>Machine-checked math: a binary-field discrete log claim and a Lean proof of Doro&#x27;s conjecture (finite case)</strong></li><li><strong>Outerport rebuilds a lost high-school robot from photos</strong></li><li><strong>Google DeepMind&#x27;s new music model you can edit like code</strong></li><li><strong>Science Corp picks Parkinson&#x27;s for its living-neuron brain implant</strong></li><li><strong>FDA approves Galleri, the first multi-cancer blood test</strong></li><li><strong>EU member states back Tesla Assisted Driving, 22-0</strong></li><li><strong>One operator, a whole fleet: Pentagon picks SpaceX, Anduril, Palantir; Saronic&#x27;s Marauder sails</strong></li><li><strong>Hermeus lands DIU&#x27;s largest-ever contract: $1.15B</strong></li><li><strong>The West&#x27;s launch crunch, and who&#x27;s moving to fill it</strong></li><li><strong>Mac mini final assembly starts in Houston</strong></li><li><strong>Varda&#x27;s W-1 capsule goes to the Smithsonian</strong></li></ol><p><strong>Signals</strong></p><ul><li>Eric Ho (Goodfire): chain-of-thought monitorability near zero in 2027 as RL length penalties and looped models compress reasoning. Oversight shifting to weights and activations (medium).</li><li>CERN opens its KiCad component libraries under a permissive license. Open circuit design becoming the institutional default, and clean parts data for board-layout agents (high on direction).</li><li>Alan Waxman (Sixth Street): ~$200B of AI chips idle in warehouses waiting on power and buildings. Power as the binding constraint; financing around idle silicon (low on the number, high on direction).</li><li>House passes the Supersonic Aviation Modernization Act by voice vote; FAA to set a noise-based supersonic standard within two years. Overland supersonic coming back (medium-high that it becomes law).</li><li>Blue Origin patent shows Starliner on New Glenn with a stowed cargo module. A possible second ride for Starliner as Atlas V retires (low).</li></ul>]]></content:encoded>
+   <enclosure url="https://audio.chrisremboldt.com/taste-daily-2026-12-16.mp3" length="30055905" type="audio/mpeg"/><guid isPermaLink="false">2971ee01-dac1-530f-9dc5-78ee3b627561</guid>
+   <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate><itunes:duration>1878</itunes:duration><itunes:explicit>true</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
   <item><title>Superintelligence comes standard. Taste costs extra.</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-15.html</link><description><![CDATA[Skydive turns ChatGPT into a real-time operator for your Mac, DeepSeek names recursive self-improvement as a target while OpenAI argues for keeping humans in the loop of understanding, Starship goes for a double catch, driverless trucks hit I-45, a motor every 45 seconds, rat neurons teaching video models, new euro notes, and a dragline that walked to Corby.
 
 Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-15.html
