@@ -6,6 +6,57 @@
   <itunes:author>Chris Remboldt</itunes:author><itunes:owner><itunes:name>Chris Remboldt</itunes:name><itunes:email>chris.remboldt@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://chrisremboldt.github.io/taste-daily/cover-v2.jpg"/><itunes:category text="Technology"/><itunes:explicit>true</itunes:explicit>
   <itunes:type>episodic</itunes:type><podcast:locked>yes</podcast:locked><podcast:guid>43f2a935-be38-5fbe-ae76-6ef42c8111a4</podcast:guid>
+  <item><title>Does this superintelligence taste funny to you?</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-17.html</link><description><![CDATA[A microreactor goes critical on its first try, the tools of mass production come home, a drone takes its first live shot, OpenSSL gets a proof, a robot pulls espresso, Shakespeare turns up in a lawsuit, a library goes dark, a superconductor nears 0 °C, and a supernova moves in a backyard telescope.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-17.html
+
+1. Radiant's Kaleidos microreactor goes critical at Idaho's DOME
+2. Atomic Industries gets up to $1.125B to build the tools of mass production
+3. Anduril's Fury fires on a live target at Emerald Flag
+4. Google's Titanium cyber model, and Cognition buys a team of hackers
+5. OpenSSL's TLS 1.3 client, formally verified in Lean
+6. Physical Intelligence's pi1 stretches robot task horizon to nearly seven minutes
+7. Tesla applies for driverless testing in California
+8. Google's Live Duplex 1 listens, watches and talks at once
+9. ARC-AGI saturates, and Dwarkesh on experts misreading their own fields
+10. A historian finds Shakespeare in a 1593 lawsuit
+11. Anna's Archive goes dark
+12. A superconductor near the freezing point of water
+13. Watching the Crab Nebula expand from a backyard
+14. A 3D engine for the original NES, and games playing games
+
+Signals:
+- 'SI' enters federal enforcement language: FTC Chair Andrew Ferguson calls Google's assistant an 'SI product' in the $1B children's privacy settlement; JD Vance: parents should decide 'what level of SI' kids get. Superintelligence becoming the regulatory word for consumer AI (medium to high).
+- Decision models become a category: Nvidia's open Nemotron 3.5 Decision 8B, Perplexity's Guardian 1 Decider, Garry Tan wiring in Google's Decisions 2. Small judgment models inside agent loops (high on direction).
+- Elon Musk: 'Agents will drive communication bandwidth requirements up by >1000X. Bodes well for Starlink.' Starlink pitched as the network for agent traffic (low on the number, medium on the pitch).
+- Australia's grid: batteries supplied 9% of evening generation but set the price 61% of the time, cutting mean evening peak from A$268 to A$121/MWh. Storage setting marginal prices before it dominates share (high).
+- Merriam-Webster's human editors chose 'agency' for 2026; Jonny Miller predicts 'aliveness' for 2027. Vocabulary moving from command to felt experience (low).]]></description><itunes:summary><![CDATA[A microreactor goes critical on its first try, the tools of mass production come home, a drone takes its first live shot, OpenSSL gets a proof, a robot pulls espresso, Shakespeare turns up in a lawsuit, a library goes dark, a superconductor nears 0 °C, and a supernova moves in a backyard telescope.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-17.html
+
+1. Radiant's Kaleidos microreactor goes critical at Idaho's DOME
+2. Atomic Industries gets up to $1.125B to build the tools of mass production
+3. Anduril's Fury fires on a live target at Emerald Flag
+4. Google's Titanium cyber model, and Cognition buys a team of hackers
+5. OpenSSL's TLS 1.3 client, formally verified in Lean
+6. Physical Intelligence's pi1 stretches robot task horizon to nearly seven minutes
+7. Tesla applies for driverless testing in California
+8. Google's Live Duplex 1 listens, watches and talks at once
+9. ARC-AGI saturates, and Dwarkesh on experts misreading their own fields
+10. A historian finds Shakespeare in a 1593 lawsuit
+11. Anna's Archive goes dark
+12. A superconductor near the freezing point of water
+13. Watching the Crab Nebula expand from a backyard
+14. A 3D engine for the original NES, and games playing games
+
+Signals:
+- 'SI' enters federal enforcement language: FTC Chair Andrew Ferguson calls Google's assistant an 'SI product' in the $1B children's privacy settlement; JD Vance: parents should decide 'what level of SI' kids get. Superintelligence becoming the regulatory word for consumer AI (medium to high).
+- Decision models become a category: Nvidia's open Nemotron 3.5 Decision 8B, Perplexity's Guardian 1 Decider, Garry Tan wiring in Google's Decisions 2. Small judgment models inside agent loops (high on direction).
+- Elon Musk: 'Agents will drive communication bandwidth requirements up by >1000X. Bodes well for Starlink.' Starlink pitched as the network for agent traffic (low on the number, medium on the pitch).
+- Australia's grid: batteries supplied 9% of evening generation but set the price 61% of the time, cutting mean evening peak from A$268 to A$121/MWh. Storage setting marginal prices before it dominates share (high).
+- Merriam-Webster's human editors chose 'agency' for 2026; Jonny Miller predicts 'aliveness' for 2027. Vocabulary moving from command to felt experience (low).]]></itunes:summary><content:encoded><![CDATA[<p>A microreactor goes critical on its first try, the tools of mass production come home, a drone takes its first live shot, OpenSSL gets a proof, a robot pulls espresso, Shakespeare turns up in a lawsuit, a library goes dark, a superconductor nears 0 °C, and a supernova moves in a backyard telescope.</p><p><a href="https://chrisremboldt.github.io/taste-daily/notes/2026-12-17.html">Full show notes: every story and Signal, with all links</a></p><ol><li><strong>Radiant&#x27;s Kaleidos microreactor goes critical at Idaho&#x27;s DOME</strong></li><li><strong>Atomic Industries gets up to $1.125B to build the tools of mass production</strong></li><li><strong>Anduril&#x27;s Fury fires on a live target at Emerald Flag</strong></li><li><strong>Google&#x27;s Titanium cyber model, and Cognition buys a team of hackers</strong></li><li><strong>OpenSSL&#x27;s TLS 1.3 client, formally verified in Lean</strong></li><li><strong>Physical Intelligence&#x27;s pi1 stretches robot task horizon to nearly seven minutes</strong></li><li><strong>Tesla applies for driverless testing in California</strong></li><li><strong>Google&#x27;s Live Duplex 1 listens, watches and talks at once</strong></li><li><strong>ARC-AGI saturates, and Dwarkesh on experts misreading their own fields</strong></li><li><strong>A historian finds Shakespeare in a 1593 lawsuit</strong></li><li><strong>Anna&#x27;s Archive goes dark</strong></li><li><strong>A superconductor near the freezing point of water</strong></li><li><strong>Watching the Crab Nebula expand from a backyard</strong></li><li><strong>A 3D engine for the original NES, and games playing games</strong></li></ol><p><strong>Signals</strong></p><ul><li>&#x27;SI&#x27; enters federal enforcement language: FTC Chair Andrew Ferguson calls Google&#x27;s assistant an &#x27;SI product&#x27; in the $1B children&#x27;s privacy settlement; JD Vance: parents should decide &#x27;what level of SI&#x27; kids get. Superintelligence becoming the regulatory word for consumer AI (medium to high).</li><li>Decision models become a category: Nvidia&#x27;s open Nemotron 3.5 Decision 8B, Perplexity&#x27;s Guardian 1 Decider, Garry Tan wiring in Google&#x27;s Decisions 2. Small judgment models inside agent loops (high on direction).</li><li>Elon Musk: &#x27;Agents will drive communication bandwidth requirements up by &gt;1000X. Bodes well for Starlink.&#x27; Starlink pitched as the network for agent traffic (low on the number, medium on the pitch).</li><li>Australia&#x27;s grid: batteries supplied 9% of evening generation but set the price 61% of the time, cutting mean evening peak from A$268 to A$121/MWh. Storage setting marginal prices before it dominates share (high).</li><li>Merriam-Webster&#x27;s human editors chose &#x27;agency&#x27; for 2026; Jonny Miller predicts &#x27;aliveness&#x27; for 2027. Vocabulary moving from command to felt experience (low).</li></ul>]]></content:encoded>
+   <enclosure url="https://audio.chrisremboldt.com/taste-daily-2026-12-17.mp3" length="30591729" type="audio/mpeg"/><guid isPermaLink="false">b1b29514-a9ab-50e3-bf2f-411688523a15</guid>
+   <pubDate>Thu, 17 Dec 2026 06:00:00 -0500</pubDate><itunes:duration>1911</itunes:duration><itunes:explicit>true</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
   <item><title>In matters of taste, superintelligence gets one vote.</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-16.html</link><description><![CDATA[An AI that reassembles shredded paper, 43,000 agents at one lab, OpenAI's Jalapeño posting about 17x Rubin per megawatt, exploits that rewrite themselves mid-attack, billing proved correct in Lean, a living-neuron implant for Parkinson's, the first multi-cancer blood test, Europe's nod for Tesla's supervised driving, fleets of drones under one operator, the launch crunch, Mac minis from Houston, and Varda's first capsule in the Smithsonian.
 
 Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-16.html
