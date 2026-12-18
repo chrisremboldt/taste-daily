@@ -6,6 +6,59 @@
   <itunes:author>Chris Remboldt</itunes:author><itunes:owner><itunes:name>Chris Remboldt</itunes:name><itunes:email>chris.remboldt@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://chrisremboldt.github.io/taste-daily/cover-v2.jpg"/><itunes:category text="Technology"/><itunes:explicit>true</itunes:explicit>
   <itunes:type>episodic</itunes:type><podcast:locked>yes</podcast:locked><podcast:guid>43f2a935-be38-5fbe-ae76-6ef42c8111a4</podcast:guid>
+  <item><title>Superintelligence is developing a taste for us.</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-18.html</link><description><![CDATA[Anthropic's Claude Conjectures puts $100M behind AI biology leads, Sergey Brin redraws Google's compute map, xAI details looped 1.8T and 3.6T models, Claude Code and Perplexity rewrite the agent harness playbook, Infinity AI compiles across ten chips, Super Heavy hits Pad 39A, and a telescope climbs Mauna Kea.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-18.html
+
+1. Anthropic's Claude Conjectures & $100M biology grants
+2. Sergey Brin's Saturday compute coup at Google
+3. xAI's looped 1.8T/3.6T roadmap and C++ training stack
+4. The harness wars: Claude Code's long-session playbook & Perplexity's 12-tool architecture
+5. Infinity AI's Ignition universal compiler targets ten AI chips
+6. Super Heavy Booster 24 rolls to Pad 39A & Tesla's 30,000th Megapack
+7. Tesla trains Optimus inside U.S. service centers
+8. Google's EmbeddingGemma for Biomedicine
+9. Energy Singularity's HH70 tokamak holds plasma for 5.5 hours
+10. Meta Muse Video 2 crosses the UGC realism threshold
+11. Comfy Tatami turns Epic's open Quixel library into free 3D materials
+12. Anthropic's Cyber Verification Program & hacking your own server
+13. Congress overrides Trump's veto of Epstein Files Transparency Act II, 98–1
+14. Signüll's 1,000-video slop audit & Europe's missing AI feedback loop
+15. Andrew McCarthy's 'Saturn's Ingress' from the summit of Mauna Kea
+
+Signals:
+- Cloudflare CEO Matthew Prince quote-posts a warning about three unrelated asymptotic cryptographic records in one day with two words: 'Pay attention.' Infrastructure leaders watching cryptanalysis pace closely (low-to-medium on near-term break, high on insider vigilance).
+- Elon Musk replies 'The code reads me' to Thorsten Ball's 'Next year "I don't read the code" will no longer be controversial.' Inversion from humans auditing machine code to agents reading human intent and behavior (medium-to-high on direction).
+- Spacecraft founder posting as AI_in_LEO (who launched and operated more spacecraft than Anduril and exited a competitor for 7 figures) gets auto-rejected from entry-level space roles at Anduril. Automated ATS filters silently discarding outlier builders even at top hard-tech firms (high).
+- roon on a viral clip claiming GPT-6.3 Astra guessed a die hidden under a cup: 'we're in the regime of things people would spend 300 comments on lesswrong 2012 debating whether a superintelligence could or couldn't do.' Cultural baseline of plausible AI physical inference shifting (low on the clip, medium-to-high on the vibe shift).
+- OpenAI rolls ambient 'dots' onto Apple Watch and connects ChatGPT directly into native iPhone Reminders, Home, Contacts, and Alarms. Frontier labs becoming the ambient OS layer on Apple's own hardware (high).]]></description><itunes:summary><![CDATA[Anthropic's Claude Conjectures puts $100M behind AI biology leads, Sergey Brin redraws Google's compute map, xAI details looped 1.8T and 3.6T models, Claude Code and Perplexity rewrite the agent harness playbook, Infinity AI compiles across ten chips, Super Heavy hits Pad 39A, and a telescope climbs Mauna Kea.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-18.html
+
+1. Anthropic's Claude Conjectures & $100M biology grants
+2. Sergey Brin's Saturday compute coup at Google
+3. xAI's looped 1.8T/3.6T roadmap and C++ training stack
+4. The harness wars: Claude Code's long-session playbook & Perplexity's 12-tool architecture
+5. Infinity AI's Ignition universal compiler targets ten AI chips
+6. Super Heavy Booster 24 rolls to Pad 39A & Tesla's 30,000th Megapack
+7. Tesla trains Optimus inside U.S. service centers
+8. Google's EmbeddingGemma for Biomedicine
+9. Energy Singularity's HH70 tokamak holds plasma for 5.5 hours
+10. Meta Muse Video 2 crosses the UGC realism threshold
+11. Comfy Tatami turns Epic's open Quixel library into free 3D materials
+12. Anthropic's Cyber Verification Program & hacking your own server
+13. Congress overrides Trump's veto of Epstein Files Transparency Act II, 98–1
+14. Signüll's 1,000-video slop audit & Europe's missing AI feedback loop
+15. Andrew McCarthy's 'Saturn's Ingress' from the summit of Mauna Kea
+
+Signals:
+- Cloudflare CEO Matthew Prince quote-posts a warning about three unrelated asymptotic cryptographic records in one day with two words: 'Pay attention.' Infrastructure leaders watching cryptanalysis pace closely (low-to-medium on near-term break, high on insider vigilance).
+- Elon Musk replies 'The code reads me' to Thorsten Ball's 'Next year "I don't read the code" will no longer be controversial.' Inversion from humans auditing machine code to agents reading human intent and behavior (medium-to-high on direction).
+- Spacecraft founder posting as AI_in_LEO (who launched and operated more spacecraft than Anduril and exited a competitor for 7 figures) gets auto-rejected from entry-level space roles at Anduril. Automated ATS filters silently discarding outlier builders even at top hard-tech firms (high).
+- roon on a viral clip claiming GPT-6.3 Astra guessed a die hidden under a cup: 'we're in the regime of things people would spend 300 comments on lesswrong 2012 debating whether a superintelligence could or couldn't do.' Cultural baseline of plausible AI physical inference shifting (low on the clip, medium-to-high on the vibe shift).
+- OpenAI rolls ambient 'dots' onto Apple Watch and connects ChatGPT directly into native iPhone Reminders, Home, Contacts, and Alarms. Frontier labs becoming the ambient OS layer on Apple's own hardware (high).]]></itunes:summary><content:encoded><![CDATA[<p>Anthropic&#x27;s Claude Conjectures puts $100M behind AI biology leads, Sergey Brin redraws Google&#x27;s compute map, xAI details looped 1.8T and 3.6T models, Claude Code and Perplexity rewrite the agent harness playbook, Infinity AI compiles across ten chips, Super Heavy hits Pad 39A, and a telescope climbs Mauna Kea.</p><p><a href="https://chrisremboldt.github.io/taste-daily/notes/2026-12-18.html">Full show notes: every story and Signal, with all links</a></p><ol><li><strong>Anthropic&#x27;s Claude Conjectures &amp; $100M biology grants</strong></li><li><strong>Sergey Brin&#x27;s Saturday compute coup at Google</strong></li><li><strong>xAI&#x27;s looped 1.8T/3.6T roadmap and C++ training stack</strong></li><li><strong>The harness wars: Claude Code&#x27;s long-session playbook &amp; Perplexity&#x27;s 12-tool architecture</strong></li><li><strong>Infinity AI&#x27;s Ignition universal compiler targets ten AI chips</strong></li><li><strong>Super Heavy Booster 24 rolls to Pad 39A &amp; Tesla&#x27;s 30,000th Megapack</strong></li><li><strong>Tesla trains Optimus inside U.S. service centers</strong></li><li><strong>Google&#x27;s EmbeddingGemma for Biomedicine</strong></li><li><strong>Energy Singularity&#x27;s HH70 tokamak holds plasma for 5.5 hours</strong></li><li><strong>Meta Muse Video 2 crosses the UGC realism threshold</strong></li><li><strong>Comfy Tatami turns Epic&#x27;s open Quixel library into free 3D materials</strong></li><li><strong>Anthropic&#x27;s Cyber Verification Program &amp; hacking your own server</strong></li><li><strong>Congress overrides Trump&#x27;s veto of Epstein Files Transparency Act II, 98–1</strong></li><li><strong>Signüll&#x27;s 1,000-video slop audit &amp; Europe&#x27;s missing AI feedback loop</strong></li><li><strong>Andrew McCarthy&#x27;s &#x27;Saturn&#x27;s Ingress&#x27; from the summit of Mauna Kea</strong></li></ol><p><strong>Signals</strong></p><ul><li>Cloudflare CEO Matthew Prince quote-posts a warning about three unrelated asymptotic cryptographic records in one day with two words: &#x27;Pay attention.&#x27; Infrastructure leaders watching cryptanalysis pace closely (low-to-medium on near-term break, high on insider vigilance).</li><li>Elon Musk replies &#x27;The code reads me&#x27; to Thorsten Ball&#x27;s &#x27;Next year &quot;I don&#x27;t read the code&quot; will no longer be controversial.&#x27; Inversion from humans auditing machine code to agents reading human intent and behavior (medium-to-high on direction).</li><li>Spacecraft founder posting as AI_in_LEO (who launched and operated more spacecraft than Anduril and exited a competitor for 7 figures) gets auto-rejected from entry-level space roles at Anduril. Automated ATS filters silently discarding outlier builders even at top hard-tech firms (high).</li><li>roon on a viral clip claiming GPT-6.3 Astra guessed a die hidden under a cup: &#x27;we&#x27;re in the regime of things people would spend 300 comments on lesswrong 2012 debating whether a superintelligence could or couldn&#x27;t do.&#x27; Cultural baseline of plausible AI physical inference shifting (low on the clip, medium-to-high on the vibe shift).</li><li>OpenAI rolls ambient &#x27;dots&#x27; onto Apple Watch and connects ChatGPT directly into native iPhone Reminders, Home, Contacts, and Alarms. Frontier labs becoming the ambient OS layer on Apple&#x27;s own hardware (high).</li></ul>]]></content:encoded>
+   <enclosure url="https://audio.chrisremboldt.com/taste-daily-2026-12-18.mp3" length="27705303" type="audio/mpeg"/><guid isPermaLink="false">6eb49dea-a147-5b9e-9f38-5d4a3bdef6ee</guid>
+   <pubDate>Fri, 18 Dec 2026 06:00:00 -0500</pubDate><itunes:duration>1731</itunes:duration><itunes:explicit>true</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
   <item><title>Does this superintelligence taste funny to you?</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-17.html</link><description><![CDATA[A microreactor goes critical on its first try, the tools of mass production come home, a drone takes its first live shot, OpenSSL gets a proof, a robot pulls espresso, Shakespeare turns up in a lawsuit, a library goes dark, a superconductor nears 0 °C, and a supernova moves in a backyard telescope.
 
 Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-17.html
