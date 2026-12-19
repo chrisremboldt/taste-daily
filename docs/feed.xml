@@ -6,6 +6,59 @@
   <itunes:author>Chris Remboldt</itunes:author><itunes:owner><itunes:name>Chris Remboldt</itunes:name><itunes:email>chris.remboldt@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://chrisremboldt.github.io/taste-daily/cover-v2.jpg"/><itunes:category text="Technology"/><itunes:explicit>true</itunes:explicit>
   <itunes:type>episodic</itunes:type><podcast:locked>yes</podcast:locked><podcast:guid>43f2a935-be38-5fbe-ae76-6ef42c8111a4</podcast:guid>
+  <item><title>The taste of superintelligence, now less artificial.</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-19.html</link><description><![CDATA[OpenAI's models hit 97% of roofline on Etched's custom silicon in 28 hours, Anthropic drops the Rattle verifiable language while sparking a safeguard firestorm, Meta ships 30B local open weights, Google launches Gemini Helium, Tesla's Austin chip fab lands a $40M grant, GM signs on for Tomahawk missiles, and Don Pettit catches a full Moon in the rivers of Bangladesh.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-19.html
+
+1. OpenAI + Etched: 97% of roofline in 28 hours on unfamiliar silicon
+2. Anthropic open-sources Rattle, a verifiable x86-64 systems language
+3. Anthropic's split day: FlashProve 0.20.0 (30x faster) & blocking LLM pretraining research
+4. Meta releases Muse Glimmer 1.5, a 30B Apache-2.0 local agentic model
+5. Google DeepMind launches Gemini Helium for high-volume parallel subagents
+6. OpenAI rolls out GPT-Live-1.2 with full-duplex live video and screen sharing
+7. Prime Intellect drops INTELLECT-4 (native RLM, 284B/13B MIT) & chip-design Nemotron
+8. Thinking Machines Lab releases TinkerBench: agents distilling models to 1% frontier cost
+9. Tesla's $8B Giga Texas chip fab lands $40M Texas Semiconductor Innovation Fund grant
+10. SpaceX's zero-subsidy BEAD deal & Starlink Mini 2 with integrated battery
+11. General Motors to manufacture Tomahawk cruise missile components for Raytheon
+12. Neuralink participant Alex Conley designs and fabricates physical parts with his mind
+13. A non-coder builds a custom C++ rendering engine 140–380x faster than Blender
+14. Dwarkesh Patel's AI-writing paradox & a16z's 6.1% household paid-AI data
+15. Don Pettit photographs moonlight glinting off the rivers of Bangladesh from the ISS
+
+Signals:
+- Chamath Palihapitiya signs his first seven-figure purchase order for SpaceXAI on behalf of 8090 ('i see this bill going up...'). Signals enterprise B2B spend on SpaceXAI scaling beyond consumer X subscriptions (medium-to-high confidence).
+- Elon Musk predicts discontinued AI4-equipped Model S and Model X vehicles will appreciate above original new MSRP like the original Roadster. Signals collector-tier pricing emerging around landmark autonomy hardware generations (low-to-medium on clearing MSRP, high on hardware-revision scarcity).
+- NASA pairs 93-year-old Apollo flight director Gene Kranz with Administrator Jared Isaacman, Carlos García-Galán, and Emily Nelson for Monday Dec 21's Moon Base mission control briefing at Johnson Space Center. Signals a deliberate Apollo-to-lunar-base operational handoff (medium-to-high confidence).
+- Anthropic expands Self-Hosted Claude Managed Agents inside private clouds and on-prem perimeters with agent pausing, OAuth workload authorization grants for MCP servers, and custom tool permission policies. Signals the enterprise battleground shifting to self-hosted agent control planes (high confidence).
+- Pieter Levels calls a long-term short on commercial office real estate and coworking spaces as knowledge work exits regular offices. Signals a second, agent-driven structural wave against office square footage (medium on REIT repricing horizon, high on direction).]]></description><itunes:summary><![CDATA[OpenAI's models hit 97% of roofline on Etched's custom silicon in 28 hours, Anthropic drops the Rattle verifiable language while sparking a safeguard firestorm, Meta ships 30B local open weights, Google launches Gemini Helium, Tesla's Austin chip fab lands a $40M grant, GM signs on for Tomahawk missiles, and Don Pettit catches a full Moon in the rivers of Bangladesh.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-19.html
+
+1. OpenAI + Etched: 97% of roofline in 28 hours on unfamiliar silicon
+2. Anthropic open-sources Rattle, a verifiable x86-64 systems language
+3. Anthropic's split day: FlashProve 0.20.0 (30x faster) & blocking LLM pretraining research
+4. Meta releases Muse Glimmer 1.5, a 30B Apache-2.0 local agentic model
+5. Google DeepMind launches Gemini Helium for high-volume parallel subagents
+6. OpenAI rolls out GPT-Live-1.2 with full-duplex live video and screen sharing
+7. Prime Intellect drops INTELLECT-4 (native RLM, 284B/13B MIT) & chip-design Nemotron
+8. Thinking Machines Lab releases TinkerBench: agents distilling models to 1% frontier cost
+9. Tesla's $8B Giga Texas chip fab lands $40M Texas Semiconductor Innovation Fund grant
+10. SpaceX's zero-subsidy BEAD deal & Starlink Mini 2 with integrated battery
+11. General Motors to manufacture Tomahawk cruise missile components for Raytheon
+12. Neuralink participant Alex Conley designs and fabricates physical parts with his mind
+13. A non-coder builds a custom C++ rendering engine 140–380x faster than Blender
+14. Dwarkesh Patel's AI-writing paradox & a16z's 6.1% household paid-AI data
+15. Don Pettit photographs moonlight glinting off the rivers of Bangladesh from the ISS
+
+Signals:
+- Chamath Palihapitiya signs his first seven-figure purchase order for SpaceXAI on behalf of 8090 ('i see this bill going up...'). Signals enterprise B2B spend on SpaceXAI scaling beyond consumer X subscriptions (medium-to-high confidence).
+- Elon Musk predicts discontinued AI4-equipped Model S and Model X vehicles will appreciate above original new MSRP like the original Roadster. Signals collector-tier pricing emerging around landmark autonomy hardware generations (low-to-medium on clearing MSRP, high on hardware-revision scarcity).
+- NASA pairs 93-year-old Apollo flight director Gene Kranz with Administrator Jared Isaacman, Carlos García-Galán, and Emily Nelson for Monday Dec 21's Moon Base mission control briefing at Johnson Space Center. Signals a deliberate Apollo-to-lunar-base operational handoff (medium-to-high confidence).
+- Anthropic expands Self-Hosted Claude Managed Agents inside private clouds and on-prem perimeters with agent pausing, OAuth workload authorization grants for MCP servers, and custom tool permission policies. Signals the enterprise battleground shifting to self-hosted agent control planes (high confidence).
+- Pieter Levels calls a long-term short on commercial office real estate and coworking spaces as knowledge work exits regular offices. Signals a second, agent-driven structural wave against office square footage (medium on REIT repricing horizon, high on direction).]]></itunes:summary><content:encoded><![CDATA[<p>OpenAI&#x27;s models hit 97% of roofline on Etched&#x27;s custom silicon in 28 hours, Anthropic drops the Rattle verifiable language while sparking a safeguard firestorm, Meta ships 30B local open weights, Google launches Gemini Helium, Tesla&#x27;s Austin chip fab lands a $40M grant, GM signs on for Tomahawk missiles, and Don Pettit catches a full Moon in the rivers of Bangladesh.</p><p><a href="https://chrisremboldt.github.io/taste-daily/notes/2026-12-19.html">Full show notes: every story and Signal, with all links</a></p><ol><li><strong>OpenAI + Etched: 97% of roofline in 28 hours on unfamiliar silicon</strong></li><li><strong>Anthropic open-sources Rattle, a verifiable x86-64 systems language</strong></li><li><strong>Anthropic&#x27;s split day: FlashProve 0.20.0 (30x faster) &amp; blocking LLM pretraining research</strong></li><li><strong>Meta releases Muse Glimmer 1.5, a 30B Apache-2.0 local agentic model</strong></li><li><strong>Google DeepMind launches Gemini Helium for high-volume parallel subagents</strong></li><li><strong>OpenAI rolls out GPT-Live-1.2 with full-duplex live video and screen sharing</strong></li><li><strong>Prime Intellect drops INTELLECT-4 (native RLM, 284B/13B MIT) &amp; chip-design Nemotron</strong></li><li><strong>Thinking Machines Lab releases TinkerBench: agents distilling models to 1% frontier cost</strong></li><li><strong>Tesla&#x27;s $8B Giga Texas chip fab lands $40M Texas Semiconductor Innovation Fund grant</strong></li><li><strong>SpaceX&#x27;s zero-subsidy BEAD deal &amp; Starlink Mini 2 with integrated battery</strong></li><li><strong>General Motors to manufacture Tomahawk cruise missile components for Raytheon</strong></li><li><strong>Neuralink participant Alex Conley designs and fabricates physical parts with his mind</strong></li><li><strong>A non-coder builds a custom C++ rendering engine 140–380x faster than Blender</strong></li><li><strong>Dwarkesh Patel&#x27;s AI-writing paradox &amp; a16z&#x27;s 6.1% household paid-AI data</strong></li><li><strong>Don Pettit photographs moonlight glinting off the rivers of Bangladesh from the ISS</strong></li></ol><p><strong>Signals</strong></p><ul><li>Chamath Palihapitiya signs his first seven-figure purchase order for SpaceXAI on behalf of 8090 (&#x27;i see this bill going up...&#x27;). Signals enterprise B2B spend on SpaceXAI scaling beyond consumer X subscriptions (medium-to-high confidence).</li><li>Elon Musk predicts discontinued AI4-equipped Model S and Model X vehicles will appreciate above original new MSRP like the original Roadster. Signals collector-tier pricing emerging around landmark autonomy hardware generations (low-to-medium on clearing MSRP, high on hardware-revision scarcity).</li><li>NASA pairs 93-year-old Apollo flight director Gene Kranz with Administrator Jared Isaacman, Carlos García-Galán, and Emily Nelson for Monday Dec 21&#x27;s Moon Base mission control briefing at Johnson Space Center. Signals a deliberate Apollo-to-lunar-base operational handoff (medium-to-high confidence).</li><li>Anthropic expands Self-Hosted Claude Managed Agents inside private clouds and on-prem perimeters with agent pausing, OAuth workload authorization grants for MCP servers, and custom tool permission policies. Signals the enterprise battleground shifting to self-hosted agent control planes (high confidence).</li><li>Pieter Levels calls a long-term short on commercial office real estate and coworking spaces as knowledge work exits regular offices. Signals a second, agent-driven structural wave against office square footage (medium on REIT repricing horizon, high on direction).</li></ul>]]></content:encoded>
+   <enclosure url="https://audio.chrisremboldt.com/taste-daily-2026-12-19.mp3" length="30347641" type="audio/mpeg"/><guid isPermaLink="false">a4964256-fc24-5197-a04d-705fdb4ed33b</guid>
+   <pubDate>Sat, 19 Dec 2026 06:00:00 -0500</pubDate><itunes:duration>1896</itunes:duration><itunes:explicit>true</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
   <item><title>Superintelligence is developing a taste for us.</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-18.html</link><description><![CDATA[Anthropic's Claude Conjectures puts $100M behind AI biology leads, Sergey Brin redraws Google's compute map, xAI details looped 1.8T and 3.6T models, Claude Code and Perplexity rewrite the agent harness playbook, Infinity AI compiles across ten chips, Super Heavy hits Pad 39A, and a telescope climbs Mauna Kea.
 
 Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-18.html
