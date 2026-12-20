@@ -6,6 +6,59 @@
   <itunes:author>Chris Remboldt</itunes:author><itunes:owner><itunes:name>Chris Remboldt</itunes:name><itunes:email>chris.remboldt@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://chrisremboldt.github.io/taste-daily/cover-v2.jpg"/><itunes:category text="Technology"/><itunes:explicit>true</itunes:explicit>
   <itunes:type>episodic</itunes:type><podcast:locked>yes</podcast:locked><podcast:guid>43f2a935-be38-5fbe-ae76-6ef42c8111a4</podcast:guid>
+  <item><title>By appointment to His Superintelligence, Purveyors of Taste.</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-20.html</link><description><![CDATA[OpenAI posts an 896-page Birch and Swinnerton-Dyer preprint, developers launch the 'MIT No Claude' license, Michael Dell hails Skydive on Windows, Harj Taggar turns open loops into a 3D Civilization map, Astra 6.3 runs 43,440 fluid simulations on urinals and toilets, SpaceX cryo-tests Booster 24 at LC-39A, U.S. intel links Russia's GRU to Serbia's Prva Iskra blast, and Obsolete Sony spotlights a clear-shell prison PS2.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-20.html
+
+1. OpenAI's 896-page Birch and Swinnerton-Dyer preprint & the math phase transition
+2. The 'Declaude' revolt & the MIT No Claude license
+3. OpenAI Skydive for Windows & Michael Dell's 'biggest change since the mouse'
+4. Harj Taggar turns OpenClaw open loops into a 3D Civilization-style game
+5. Apple's Personal Knowledge Graph on macOS (~/Library/Biome & IntelligencePlatform)
+6. Fluid-dynamics weekend: Astra 6.3 tackles 'Poseidon's Kiss' & the 'Khaki Urinal Test'
+7. Erwin Coumans's 'Bullet is back': CUDA-to-WebGPU physics aims for 10x robotics RL
+8. SpaceX's double-coast weekend: Booster 24 cryo at LC-39A, Flight 16, 'Don't Panic' & V3 Starlink
+9. U.S. intelligence links Russia's GRU to Serbian Prva Iskra munitions blast
+10. Ashlee Vance's Neuralink film 'Mind Wide Open' & Noland Arbaugh's first surgery
+11. Nikita Bier rigs Astra Ultrafast to potty-train his dog
+12. Timothée Chalamet goes off-script on SNL demanding AI guardrails
+13. Signüll on the collapse of Instagram posting & the missing middle of the internet
+14. Grimes on music as a spiritual practice, not a game to be won
+15. 1938 heavy industry: assembling a quadruple 14-inch naval gun battery
+16. Constraint-driven hardware: the prison-approved clear-shell PlayStation 2
+
+Signals:
+- Perplexity CEO Aravind Srinivas announced Perplexity for Mac now imports Claude Code and Codex projects, skills, and connectors—indicating coding-agent harnesses are becoming portable commodities with near-zero switching cost (high confidence).
+- Figure AI founder Brett Adcock posted 'Humanoid robots are the next H100'—indicating robotics founders are reframing humanoids as capex-grade compute/labor clusters sold via fleet-leasing and infrastructure financing (medium confidence).
+- Wharton professor Ethan Mollick noted many extended families now have a story of a significant medical issue caught by an LLM—indicating consumer medical triage has crossed into household infrastructure ahead of formal clinical integration (high confidence).
+- Engineer Lauren Tan quoted her prediction of a 'renaissance in programming language and runtime research' and 'time to rewrite all software,' adding 'excited for 2027'—indicating frontier builders expect AI-assisted verification to trigger clean-slate systems rewrites next year (medium-high confidence).]]></description><itunes:summary><![CDATA[OpenAI posts an 896-page Birch and Swinnerton-Dyer preprint, developers launch the 'MIT No Claude' license, Michael Dell hails Skydive on Windows, Harj Taggar turns open loops into a 3D Civilization map, Astra 6.3 runs 43,440 fluid simulations on urinals and toilets, SpaceX cryo-tests Booster 24 at LC-39A, U.S. intel links Russia's GRU to Serbia's Prva Iskra blast, and Obsolete Sony spotlights a clear-shell prison PS2.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-20.html
+
+1. OpenAI's 896-page Birch and Swinnerton-Dyer preprint & the math phase transition
+2. The 'Declaude' revolt & the MIT No Claude license
+3. OpenAI Skydive for Windows & Michael Dell's 'biggest change since the mouse'
+4. Harj Taggar turns OpenClaw open loops into a 3D Civilization-style game
+5. Apple's Personal Knowledge Graph on macOS (~/Library/Biome & IntelligencePlatform)
+6. Fluid-dynamics weekend: Astra 6.3 tackles 'Poseidon's Kiss' & the 'Khaki Urinal Test'
+7. Erwin Coumans's 'Bullet is back': CUDA-to-WebGPU physics aims for 10x robotics RL
+8. SpaceX's double-coast weekend: Booster 24 cryo at LC-39A, Flight 16, 'Don't Panic' & V3 Starlink
+9. U.S. intelligence links Russia's GRU to Serbian Prva Iskra munitions blast
+10. Ashlee Vance's Neuralink film 'Mind Wide Open' & Noland Arbaugh's first surgery
+11. Nikita Bier rigs Astra Ultrafast to potty-train his dog
+12. Timothée Chalamet goes off-script on SNL demanding AI guardrails
+13. Signüll on the collapse of Instagram posting & the missing middle of the internet
+14. Grimes on music as a spiritual practice, not a game to be won
+15. 1938 heavy industry: assembling a quadruple 14-inch naval gun battery
+16. Constraint-driven hardware: the prison-approved clear-shell PlayStation 2
+
+Signals:
+- Perplexity CEO Aravind Srinivas announced Perplexity for Mac now imports Claude Code and Codex projects, skills, and connectors—indicating coding-agent harnesses are becoming portable commodities with near-zero switching cost (high confidence).
+- Figure AI founder Brett Adcock posted 'Humanoid robots are the next H100'—indicating robotics founders are reframing humanoids as capex-grade compute/labor clusters sold via fleet-leasing and infrastructure financing (medium confidence).
+- Wharton professor Ethan Mollick noted many extended families now have a story of a significant medical issue caught by an LLM—indicating consumer medical triage has crossed into household infrastructure ahead of formal clinical integration (high confidence).
+- Engineer Lauren Tan quoted her prediction of a 'renaissance in programming language and runtime research' and 'time to rewrite all software,' adding 'excited for 2027'—indicating frontier builders expect AI-assisted verification to trigger clean-slate systems rewrites next year (medium-high confidence).]]></itunes:summary><content:encoded><![CDATA[<p>OpenAI posts an 896-page Birch and Swinnerton-Dyer preprint, developers launch the &#x27;MIT No Claude&#x27; license, Michael Dell hails Skydive on Windows, Harj Taggar turns open loops into a 3D Civilization map, Astra 6.3 runs 43,440 fluid simulations on urinals and toilets, SpaceX cryo-tests Booster 24 at LC-39A, U.S. intel links Russia&#x27;s GRU to Serbia&#x27;s Prva Iskra blast, and Obsolete Sony spotlights a clear-shell prison PS2.</p><p><a href="https://chrisremboldt.github.io/taste-daily/notes/2026-12-20.html">Full show notes: every story and Signal, with all links</a></p><ol><li><strong>OpenAI&#x27;s 896-page Birch and Swinnerton-Dyer preprint &amp; the math phase transition</strong></li><li><strong>The &#x27;Declaude&#x27; revolt &amp; the MIT No Claude license</strong></li><li><strong>OpenAI Skydive for Windows &amp; Michael Dell&#x27;s &#x27;biggest change since the mouse&#x27;</strong></li><li><strong>Harj Taggar turns OpenClaw open loops into a 3D Civilization-style game</strong></li><li><strong>Apple&#x27;s Personal Knowledge Graph on macOS (~/Library/Biome &amp; IntelligencePlatform)</strong></li><li><strong>Fluid-dynamics weekend: Astra 6.3 tackles &#x27;Poseidon&#x27;s Kiss&#x27; &amp; the &#x27;Khaki Urinal Test&#x27;</strong></li><li><strong>Erwin Coumans&#x27;s &#x27;Bullet is back&#x27;: CUDA-to-WebGPU physics aims for 10x robotics RL</strong></li><li><strong>SpaceX&#x27;s double-coast weekend: Booster 24 cryo at LC-39A, Flight 16, &#x27;Don&#x27;t Panic&#x27; &amp; V3 Starlink</strong></li><li><strong>U.S. intelligence links Russia&#x27;s GRU to Serbian Prva Iskra munitions blast</strong></li><li><strong>Ashlee Vance&#x27;s Neuralink film &#x27;Mind Wide Open&#x27; &amp; Noland Arbaugh&#x27;s first surgery</strong></li><li><strong>Nikita Bier rigs Astra Ultrafast to potty-train his dog</strong></li><li><strong>Timothée Chalamet goes off-script on SNL demanding AI guardrails</strong></li><li><strong>Signüll on the collapse of Instagram posting &amp; the missing middle of the internet</strong></li><li><strong>Grimes on music as a spiritual practice, not a game to be won</strong></li><li><strong>1938 heavy industry: assembling a quadruple 14-inch naval gun battery</strong></li><li><strong>Constraint-driven hardware: the prison-approved clear-shell PlayStation 2</strong></li></ol><p><strong>Signals</strong></p><ul><li>Perplexity CEO Aravind Srinivas announced Perplexity for Mac now imports Claude Code and Codex projects, skills, and connectors—indicating coding-agent harnesses are becoming portable commodities with near-zero switching cost (high confidence).</li><li>Figure AI founder Brett Adcock posted &#x27;Humanoid robots are the next H100&#x27;—indicating robotics founders are reframing humanoids as capex-grade compute/labor clusters sold via fleet-leasing and infrastructure financing (medium confidence).</li><li>Wharton professor Ethan Mollick noted many extended families now have a story of a significant medical issue caught by an LLM—indicating consumer medical triage has crossed into household infrastructure ahead of formal clinical integration (high confidence).</li><li>Engineer Lauren Tan quoted her prediction of a &#x27;renaissance in programming language and runtime research&#x27; and &#x27;time to rewrite all software,&#x27; adding &#x27;excited for 2027&#x27;—indicating frontier builders expect AI-assisted verification to trigger clean-slate systems rewrites next year (medium-high confidence).</li></ul>]]></content:encoded>
+   <enclosure url="https://audio.chrisremboldt.com/taste-daily-2026-12-20.mp3" length="29187804" type="audio/mpeg"/><guid isPermaLink="false">189f8b0d-70eb-50ea-a019-0aed10bdd1f7</guid>
+   <pubDate>Sun, 20 Dec 2026 06:00:00 -0500</pubDate><itunes:duration>1824</itunes:duration><itunes:explicit>true</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
   <item><title>The taste of superintelligence, now less artificial.</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-19.html</link><description><![CDATA[OpenAI's models hit 97% of roofline on Etched's custom silicon in 28 hours, Anthropic drops the Rattle verifiable language while sparking a safeguard firestorm, Meta ships 30B local open weights, Google launches Gemini Helium, Tesla's Austin chip fab lands a $40M grant, GM signs on for Tomahawk missiles, and Don Pettit catches a full Moon in the rivers of Bangladesh.
 
 Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-19.html
