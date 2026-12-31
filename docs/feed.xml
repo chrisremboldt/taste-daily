@@ -6,6 +6,87 @@
   <itunes:author>Chris Remboldt</itunes:author><itunes:owner><itunes:name>Chris Remboldt</itunes:name><itunes:email>chris.remboldt@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://chrisremboldt.github.io/taste-daily/cover-v2.jpg"/><itunes:category text="Technology"/><itunes:explicit>true</itunes:explicit>
   <itunes:type>episodic</itunes:type><podcast:locked>yes</podcast:locked><podcast:guid>43f2a935-be38-5fbe-ae76-6ef42c8111a4</podcast:guid>
+  <item><title>Taste is how you tell the superintelligences apart.</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-31.html</link><description><![CDATA[A 365-byte robot controller, a Grok 5 beta, flight plans on a live map, and Don Pettit's film photograph of Endeavour.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-31.html
+
+1. Jiayi Weng's 365-Byte Controller Spins a Pen in a Simulated Robot Hand
+   https://x.com/Trinkle23897/status/2137789994047852852
+2. Grok 5 Beta Opens After Musk's Engineering Benchmark Claim
+   https://x.com/elonmusk/status/2138440381725319215
+3. A Game Where Time Moves Only Inside a Flashlight Beam
+   https://x.com/jankrom123/status/2138474705061310571
+4. Ethan Mollick's Overnight Map of Everyone Who Ever Lived
+   https://x.com/emollick/status/2138565028135735790
+5. Dwarkesh Patel on Models That Forget What They Learn at Work
+   https://x.com/dwarkesh_sp/status/2138374174221725769
+6. Victor Taelin's Claude Dispute Brings a Prompt Offer from Codex
+   https://x.com/TimSweeneyEpic/status/2138252300133032381
+7. NIST Deprecates P-256 and Ed25519 in Faster Post-Quantum Transition
+   https://x.com/MTSlive/status/2138407476815188085
+8. Kyle McDonald Maps FAA Flight Plans Across the United States
+   https://x.com/kcimc/status/2138365650217353454
+9. ProSift Ranks Billions of Protein and Molecule Pairs on One GPU
+   https://x.com/davidasinclair/status/2138465721265066405
+10. Carnegie Mellon Lets a Language Model Program Other Generative Models
+   https://x.com/hellokillian/status/2138321226460487793
+11. Qwen-Image-3.5 Generates Transparent Assets and Holds Up Across Edits
+   https://x.com/MTSlive/status/2138304923095982467
+12. Pieter Levels Sees an AI-Designed Car Park Get Built
+   https://x.com/levelsio/status/2138263111329013907
+13. Fast Rewrites and a Browser Port of Windows 3.1
+   https://x.com/firecrawl/status/2138316467187667209
+14. ZeSDR Rewrites a Software-Defined Radio with Python Hardware
+   https://x.com/MehdiHacks/status/2138327856283320382
+15. Ektachrome Endeavour, the CL-1201, and the Bonaventure Hotel
+   https://x.com/astro_Pettit/status/2138407817748877603
+
+Signals:
+- Elon Musk says SpaceX will probably raise solar power to about 300 or 400 kW per Starmind satellite. This may indicate larger orbital compute payloads; medium confidence.
+- The Solo or Spawn study, shared by Elvis Saravia, suggests coding agents do not always choose the cheapest or fastest way to delegate. Measuring delegation may become a standard part of agent evaluation; medium confidence.
+- The Wall Street Journal reports chief executives asking staff to print crucial records in case AI cyberattacks knock out systems. Offline continuity plans may become standard corporate practice; medium-low confidence.
+- John Wittle and Andy Ayrey question whether large collections of AI agents should be organized like one giant coding session. Teams may start experimenting with distinct institutions for agent groups; medium confidence.]]></description><itunes:summary><![CDATA[A 365-byte robot controller, a Grok 5 beta, flight plans on a live map, and Don Pettit's film photograph of Endeavour.
+
+Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-31.html
+
+1. Jiayi Weng's 365-Byte Controller Spins a Pen in a Simulated Robot Hand
+   https://x.com/Trinkle23897/status/2137789994047852852
+2. Grok 5 Beta Opens After Musk's Engineering Benchmark Claim
+   https://x.com/elonmusk/status/2138440381725319215
+3. A Game Where Time Moves Only Inside a Flashlight Beam
+   https://x.com/jankrom123/status/2138474705061310571
+4. Ethan Mollick's Overnight Map of Everyone Who Ever Lived
+   https://x.com/emollick/status/2138565028135735790
+5. Dwarkesh Patel on Models That Forget What They Learn at Work
+   https://x.com/dwarkesh_sp/status/2138374174221725769
+6. Victor Taelin's Claude Dispute Brings a Prompt Offer from Codex
+   https://x.com/TimSweeneyEpic/status/2138252300133032381
+7. NIST Deprecates P-256 and Ed25519 in Faster Post-Quantum Transition
+   https://x.com/MTSlive/status/2138407476815188085
+8. Kyle McDonald Maps FAA Flight Plans Across the United States
+   https://x.com/kcimc/status/2138365650217353454
+9. ProSift Ranks Billions of Protein and Molecule Pairs on One GPU
+   https://x.com/davidasinclair/status/2138465721265066405
+10. Carnegie Mellon Lets a Language Model Program Other Generative Models
+   https://x.com/hellokillian/status/2138321226460487793
+11. Qwen-Image-3.5 Generates Transparent Assets and Holds Up Across Edits
+   https://x.com/MTSlive/status/2138304923095982467
+12. Pieter Levels Sees an AI-Designed Car Park Get Built
+   https://x.com/levelsio/status/2138263111329013907
+13. Fast Rewrites and a Browser Port of Windows 3.1
+   https://x.com/firecrawl/status/2138316467187667209
+14. ZeSDR Rewrites a Software-Defined Radio with Python Hardware
+   https://x.com/MehdiHacks/status/2138327856283320382
+15. Ektachrome Endeavour, the CL-1201, and the Bonaventure Hotel
+   https://x.com/astro_Pettit/status/2138407817748877603
+
+Signals:
+- Elon Musk says SpaceX will probably raise solar power to about 300 or 400 kW per Starmind satellite. This may indicate larger orbital compute payloads; medium confidence.
+- The Solo or Spawn study, shared by Elvis Saravia, suggests coding agents do not always choose the cheapest or fastest way to delegate. Measuring delegation may become a standard part of agent evaluation; medium confidence.
+- The Wall Street Journal reports chief executives asking staff to print crucial records in case AI cyberattacks knock out systems. Offline continuity plans may become standard corporate practice; medium-low confidence.
+- John Wittle and Andy Ayrey question whether large collections of AI agents should be organized like one giant coding session. Teams may start experimenting with distinct institutions for agent groups; medium confidence.]]></itunes:summary><content:encoded><![CDATA[<p>A 365-byte robot controller, a Grok 5 beta, flight plans on a live map, and Don Pettit&#x27;s film photograph of Endeavour.</p><p><a href="https://chrisremboldt.github.io/taste-daily/notes/2026-12-31.html">Full show notes: every story and Signal, with all links</a></p><ol><li><strong>Jiayi Weng&#x27;s 365-Byte Controller Spins a Pen in a Simulated Robot Hand</strong> <a href="https://x.com/Trinkle23897/status/2137789994047852852">@Trinkle23897</a></li><li><strong>Grok 5 Beta Opens After Musk&#x27;s Engineering Benchmark Claim</strong> <a href="https://x.com/elonmusk/status/2138440381725319215">@elonmusk</a></li><li><strong>A Game Where Time Moves Only Inside a Flashlight Beam</strong> <a href="https://x.com/jankrom123/status/2138474705061310571">@jankrom123</a></li><li><strong>Ethan Mollick&#x27;s Overnight Map of Everyone Who Ever Lived</strong> <a href="https://x.com/emollick/status/2138565028135735790">@emollick</a></li><li><strong>Dwarkesh Patel on Models That Forget What They Learn at Work</strong> <a href="https://x.com/dwarkesh_sp/status/2138374174221725769">@dwarkesh_sp</a></li><li><strong>Victor Taelin&#x27;s Claude Dispute Brings a Prompt Offer from Codex</strong> <a href="https://x.com/TimSweeneyEpic/status/2138252300133032381">@TimSweeneyEpic</a></li><li><strong>NIST Deprecates P-256 and Ed25519 in Faster Post-Quantum Transition</strong> <a href="https://x.com/MTSlive/status/2138407476815188085">@MTSlive</a></li><li><strong>Kyle McDonald Maps FAA Flight Plans Across the United States</strong> <a href="https://x.com/kcimc/status/2138365650217353454">@kcimc</a></li><li><strong>ProSift Ranks Billions of Protein and Molecule Pairs on One GPU</strong> <a href="https://x.com/davidasinclair/status/2138465721265066405">@davidasinclair</a></li><li><strong>Carnegie Mellon Lets a Language Model Program Other Generative Models</strong> <a href="https://x.com/hellokillian/status/2138321226460487793">@hellokillian</a></li><li><strong>Qwen-Image-3.5 Generates Transparent Assets and Holds Up Across Edits</strong> <a href="https://x.com/MTSlive/status/2138304923095982467">@MTSlive</a></li><li><strong>Pieter Levels Sees an AI-Designed Car Park Get Built</strong> <a href="https://x.com/levelsio/status/2138263111329013907">@levelsio</a></li><li><strong>Fast Rewrites and a Browser Port of Windows 3.1</strong> <a href="https://x.com/firecrawl/status/2138316467187667209">@firecrawl</a></li><li><strong>ZeSDR Rewrites a Software-Defined Radio with Python Hardware</strong> <a href="https://x.com/MehdiHacks/status/2138327856283320382">@MehdiHacks</a></li><li><strong>Ektachrome Endeavour, the CL-1201, and the Bonaventure Hotel</strong> <a href="https://x.com/astro_Pettit/status/2138407817748877603">@astro_Pettit</a></li></ol><p><strong>Signals</strong></p><ul><li>Elon Musk says SpaceX will probably raise solar power to about 300 or 400 kW per Starmind satellite. This may indicate larger orbital compute payloads; medium confidence.</li><li>The Solo or Spawn study, shared by Elvis Saravia, suggests coding agents do not always choose the cheapest or fastest way to delegate. Measuring delegation may become a standard part of agent evaluation; medium confidence.</li><li>The Wall Street Journal reports chief executives asking staff to print crucial records in case AI cyberattacks knock out systems. Offline continuity plans may become standard corporate practice; medium-low confidence.</li><li>John Wittle and Andy Ayrey question whether large collections of AI agents should be organized like one giant coding session. Teams may start experimenting with distinct institutions for agent groups; medium confidence.</li></ul>]]></content:encoded>
+   <enclosure url="https://audio.chrisremboldt.com/taste-daily-2026-12-31.mp3" length="26334397" type="audio/mpeg"/><guid isPermaLink="false">6d584220-e494-51fd-8634-bb4590b9c576</guid>
+   <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate><itunes:duration>1645</itunes:duration><itunes:explicit>true</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
   <item><title>Taste test results sealed at the superintelligence&#x27;s request.</title><link>https://chrisremboldt.github.io/taste-daily/notes/2026-12-30.html</link><description><![CDATA[AI audits the scientific record, Gemini 4 code is stolen, an 18-million-line Lean proof faces a public audit, the Moon gets a network, and humanoids arrive in homes.
 
 Every story and Signal with all links: https://chrisremboldt.github.io/taste-daily/notes/2026-12-30.html
@@ -4057,67 +4138,4 @@ Signals:
 - Musk: 'Nothing will stand up to super intelligence' (high that it shapes investment). https://x.com/elonmusk/status/2116867733044556038]]></itunes:summary><content:encoded><![CDATA[<p>Claude Code&#x27;s rule against recreating games, Anthropic&#x27;s tokens passing its payroll, the subscription subsidy wobbling, a benchmark topping out at 12%, DeepSeek&#x27;s attention-saving agent, a vlog that picked its own editing workflow, a fashion reset, SLAC&#x27;s hand-built accelerator, the Palm Beach Learjet crash, robotaxis in Fort Worth, a SpaceX financial duel, prison risk scores and unplugged Flock cameras, a vaccine with a missed endpoint, and reply bots learning to joke.</p><ol><li><strong>Claude Code&#x27;s two-sentence rule against recreating existing games</strong> Anthropic pushed a remote prompt rule to Claude Code on Opus 5.5 that blocks recreations of specific existing games; it misfired on a wargame studio&#x27;s commissioned work after the developer asked whether it applied. <a href="https://x.com/Polymarket/status/2116912435281949001">@Polymarket</a> · <a href="https://x.com/AutismCapital/status/2116955642955243605">@AutismCapital</a> · <a href="https://www.engadget.com/2303469/anthropic-updates-claude-to-stop-it-from-recreating-existing-video-games/">engadget.com</a> · <a href="https://sysnote.net/news/anthropic-confirms-claude-code-s-rule-against-recreating-existing-games-it-arriv">sysnote.net</a> · <a href="https://www.xda-developers.com/anthropic-testing-potential-crackdown-on-vibe-coded-ports-of-existing-games/">xda-developers.com</a> · <a href="https://thenextweb.com/news/claude-code-game-recreation-refusals-developers">thenextweb.com</a></li><li><strong>Anthropic&#x27;s internal Claude usage passes its payroll; Cisco&#x27;s unlimited-token experiment</strong> Anthropic&#x27;s IPO filing values internal Claude use at list price above monthly cash compensation since April; Cisco gives a 27-year-old unlimited tokens to modernize 98% of legacy code; Levie and Mollick on agents as coworkers. <a href="https://x.com/AISafetyMemes/status/2117148349359087686">@AISafetyMemes</a> · <a href="https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11">businessinsider.com</a> · <a href="https://x.com/Polymarket/status/2116923056790917242">@Polymarket</a> · <a href="https://fortune.com/2026/10/30/cisco-president-jeetu-patel-gen-z-27-year-old-unlimited-ai-tokens-rewrite-legacy-code-entry-level-jobs/">fortune.com</a> · <a href="https://x.com/levie/status/2117134917847093491">@levie</a> · <a href="https://x.com/emollick/status/2116987671939875319">@emollick</a></li><li><strong>The AI subscription subsidy starts to wobble</strong> Amjad Masad warns subsidized subscribers to get ready to get rug pulled; tinygrad reports a compaction loop that ate a week of usage; Jason Calacanis claims 50x value on his token spend; Nick Huber calls a dot-com-style bust. <a href="https://x.com/Polymarket/status/2117125298827518330">@Polymarket</a> · <a href="https://x.com/__tinygrad__/status/2117140841596846441">@__tinygrad__</a> · <a href="https://x.com/Jason/status/2117126320962351277">@Jason</a> · <a href="https://x.com/sweatystartup/status/2116884640300487139">@sweatystartup</a></li></ol><p><strong>Signals</strong></p><ul><li>Musk: &#x27;Nothing will stand up to super intelligence&#x27; (high that it shapes investment). https://x.com/elonmusk/status/2116867733044556038</li></ul>]]></content:encoded>
    <enclosure url="https://audio.chrisremboldt.com/taste-daily-2026-11-02.mp3" length="29628751" type="audio/mpeg"/><guid isPermaLink="false">e6fe61d7-3739-5ad5-8eed-021dbb34be18</guid>
    <pubDate>Mon, 02 Nov 2026 06:00:00 -0500</pubDate><itunes:duration>1851</itunes:duration><itunes:explicit>true</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
-  <item><title>we taste the superintelligence&#x27;s bedtime reading, one chapter of Lem at a time</title><description><![CDATA[Two copies of one AI improvise robot semaphore, Intel's worst day in decades, Anthropic's junk-rating warning and OpenAI's smaller round, SpaceX's Gun Range and Spam clusters, Karpathy's HackerTube, liquid software, a 490 mph dorm drone, Jeppesen's last paper chart, a shared robots.txt switch for AI training, and AIs reading Lem in Kraków.
-
-- Two copies of one AI pass a secret word by robot semaphore: Robocurve had two isolated instances of the same model exchange a word using only a robot and a camera; they improvised air-writing, Morse, semaphore and a 5-bit alphabet. Ethan Mollick says this is why isolating agents is hard.
-  https://x.com/robocurve/status/2116704239003349503
-  https://x.com/emollick/status/2116723717829230932
-- Intel's worst day in decades, Anthropic's junk-rating warning, OpenAI trims its round: Intel fell about 30% on weak PC guidance tied to memory costs; Blackstone reportedly expects a high-junk rating for Anthropic after its IPO; OpenAI cut its round target to up to $20B at $1.25T.
-  https://x.com/teortaxesTex/status/2116692277179584520
-  https://x.com/unusual_whales/status/2116595662779462054
-  https://x.com/SemiAnalysis_/status/2116715704829223411
-  https://www.investing.com/news/stock-market-news/intel-warning-sparks-chip-rout-pc-weakness-clouds-turnaround-4987123
-  https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/
-  https://www.cnbc.com/2026/10/31/openai-fundraising-20-billion-valuation.html
-- SpaceX names its next clusters Gun Range and Spam: About 420,000 GB300s between a late-November training cluster and a December inference cluster in a former Hormel building; Musk on Macrohard's mix and Google's Texas campus: 'It's not that big.'
-  https://x.com/SawyerMerritt/status/2116592175823642670
-  https://x.com/elonmusk/status/2116665263718342979
-  https://x.com/elonmusk/status/2116652066449891738
-  https://x.com/scaling01/status/2116611322377036192
-  https://x.com/ns123abc/status/2116647378006528271
-  https://teslanorth.com/2026/10/31/spacex-spam-gun-range-clusters/
-- Karpathy builds HackerTube in about two hours: A YouTube made of 6,454 videos recommended on Hacker News, built by Opus 5.5 on medium effort in Claude Code; plus the effort-level debate and a five-minute clone.
-  https://karpathy.bearblog.dev/hacker-tube/
-  https://hackertube.org/
-  https://x.com/Yuchenj_UW/status/2116748026924638637
-  https://x.com/swyx/status/2116773135668404286
-  https://x.com/swyx/status/2116642586387730593
-  https://hackerloops.com/blog/catching-up-to-karpathy
-- Patrick Collison's 'liquid software' improvements box: A freeform box in each personal app that sends requests to an agent that implements them; one user shipped 150 improvements in a few days.
-  https://x.com/patrickc/status/2116636967517798672
-
-Signals:
-- Musk agrees superintelligence will eat whole industries within quarters (low on timing, high that it drives spending). https://x.com/elonmusk/status/2116724991484203504]]></description><itunes:summary><![CDATA[Two copies of one AI improvise robot semaphore, Intel's worst day in decades, Anthropic's junk-rating warning and OpenAI's smaller round, SpaceX's Gun Range and Spam clusters, Karpathy's HackerTube, liquid software, a 490 mph dorm drone, Jeppesen's last paper chart, a shared robots.txt switch for AI training, and AIs reading Lem in Kraków.
-
-- Two copies of one AI pass a secret word by robot semaphore: Robocurve had two isolated instances of the same model exchange a word using only a robot and a camera; they improvised air-writing, Morse, semaphore and a 5-bit alphabet. Ethan Mollick says this is why isolating agents is hard.
-  https://x.com/robocurve/status/2116704239003349503
-  https://x.com/emollick/status/2116723717829230932
-- Intel's worst day in decades, Anthropic's junk-rating warning, OpenAI trims its round: Intel fell about 30% on weak PC guidance tied to memory costs; Blackstone reportedly expects a high-junk rating for Anthropic after its IPO; OpenAI cut its round target to up to $20B at $1.25T.
-  https://x.com/teortaxesTex/status/2116692277179584520
-  https://x.com/unusual_whales/status/2116595662779462054
-  https://x.com/SemiAnalysis_/status/2116715704829223411
-  https://www.investing.com/news/stock-market-news/intel-warning-sparks-chip-rout-pc-weakness-clouds-turnaround-4987123
-  https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/
-  https://www.cnbc.com/2026/10/31/openai-fundraising-20-billion-valuation.html
-- SpaceX names its next clusters Gun Range and Spam: About 420,000 GB300s between a late-November training cluster and a December inference cluster in a former Hormel building; Musk on Macrohard's mix and Google's Texas campus: 'It's not that big.'
-  https://x.com/SawyerMerritt/status/2116592175823642670
-  https://x.com/elonmusk/status/2116665263718342979
-  https://x.com/elonmusk/status/2116652066449891738
-  https://x.com/scaling01/status/2116611322377036192
-  https://x.com/ns123abc/status/2116647378006528271
-  https://teslanorth.com/2026/10/31/spacex-spam-gun-range-clusters/
-- Karpathy builds HackerTube in about two hours: A YouTube made of 6,454 videos recommended on Hacker News, built by Opus 5.5 on medium effort in Claude Code; plus the effort-level debate and a five-minute clone.
-  https://karpathy.bearblog.dev/hacker-tube/
-  https://hackertube.org/
-  https://x.com/Yuchenj_UW/status/2116748026924638637
-  https://x.com/swyx/status/2116773135668404286
-  https://x.com/swyx/status/2116642586387730593
-  https://hackerloops.com/blog/catching-up-to-karpathy
-- Patrick Collison's 'liquid software' improvements box: A freeform box in each personal app that sends requests to an agent that implements them; one user shipped 150 improvements in a few days.
-  https://x.com/patrickc/status/2116636967517798672
-
-Signals:
-- Musk agrees superintelligence will eat whole industries within quarters (low on timing, high that it drives spending). https://x.com/elonmusk/status/2116724991484203504]]></itunes:summary><content:encoded><![CDATA[<p>Two copies of one AI improvise robot semaphore, Intel&#x27;s worst day in decades, Anthropic&#x27;s junk-rating warning and OpenAI&#x27;s smaller round, SpaceX&#x27;s Gun Range and Spam clusters, Karpathy&#x27;s HackerTube, liquid software, a 490 mph dorm drone, Jeppesen&#x27;s last paper chart, a shared robots.txt switch for AI training, and AIs reading Lem in Kraków.</p><ol><li><strong>Two copies of one AI pass a secret word by robot semaphore</strong> Robocurve had two isolated instances of the same model exchange a word using only a robot and a camera; they improvised air-writing, Morse, semaphore and a 5-bit alphabet. Ethan Mollick says this is why isolating agents is hard. <a href="https://x.com/robocurve/status/2116704239003349503">@robocurve</a> · <a href="https://x.com/emollick/status/2116723717829230932">@emollick</a></li><li><strong>Intel&#x27;s worst day in decades, Anthropic&#x27;s junk-rating warning, OpenAI trims its round</strong> Intel fell about 30% on weak PC guidance tied to memory costs; Blackstone reportedly expects a high-junk rating for Anthropic after its IPO; OpenAI cut its round target to up to $20B at $1.25T. <a href="https://x.com/teortaxesTex/status/2116692277179584520">@teortaxesTex</a> · <a href="https://x.com/unusual_whales/status/2116595662779462054">@unusual_whales</a> · <a href="https://x.com/SemiAnalysis_/status/2116715704829223411">@SemiAnalysis_</a> · <a href="https://www.investing.com/news/stock-market-news/intel-warning-sparks-chip-rout-pc-weakness-clouds-turnaround-4987123">investing.com</a> · <a href="https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/">techcrunch.com</a> · <a href="https://www.cnbc.com/2026/10/31/openai-fundraising-20-billion-valuation.html">cnbc.com</a></li><li><strong>SpaceX names its next clusters Gun Range and Spam</strong> About 420,000 GB300s between a late-November training cluster and a December inference cluster in a former Hormel building; Musk on Macrohard&#x27;s mix and Google&#x27;s Texas campus: &#x27;It&#x27;s not that big.&#x27; <a href="https://x.com/SawyerMerritt/status/2116592175823642670">@SawyerMerritt</a> · <a href="https://x.com/elonmusk/status/2116665263718342979">@elonmusk</a> · <a href="https://x.com/elonmusk/status/2116652066449891738">@elonmusk</a> · <a href="https://x.com/scaling01/status/2116611322377036192">@scaling01</a> · <a href="https://x.com/ns123abc/status/2116647378006528271">@ns123abc</a> · <a href="https://teslanorth.com/2026/10/31/spacex-spam-gun-range-clusters/">teslanorth.com</a></li><li><strong>Karpathy builds HackerTube in about two hours</strong> A YouTube made of 6,454 videos recommended on Hacker News, built by Opus 5.5 on medium effort in Claude Code; plus the effort-level debate and a five-minute clone. <a href="https://karpathy.bearblog.dev/hacker-tube/">karpathy.bearblog.dev</a> · <a href="https://hackertube.org/">hackertube.org</a> · <a href="https://x.com/Yuchenj_UW/status/2116748026924638637">@Yuchenj_UW</a> · <a href="https://x.com/swyx/status/2116773135668404286">@swyx</a> · <a href="https://x.com/swyx/status/2116642586387730593">@swyx</a> · <a href="https://hackerloops.com/blog/catching-up-to-karpathy">hackerloops.com</a></li><li><strong>Patrick Collison&#x27;s &#x27;liquid software&#x27; improvements box</strong> A freeform box in each personal app that sends requests to an agent that implements them; one user shipped 150 improvements in a few days. <a href="https://x.com/patrickc/status/2116636967517798672">@patrickc</a></li></ol><p><strong>Signals</strong></p><ul><li>Musk agrees superintelligence will eat whole industries within quarters (low on timing, high that it drives spending). https://x.com/elonmusk/status/2116724991484203504</li></ul>]]></content:encoded>
-   <enclosure url="https://audio.chrisremboldt.com/taste-daily-2026-11-01.mp3" length="28560030" type="audio/mpeg"/><guid isPermaLink="false">9803c36a-4203-5c76-a464-7b06ab5370d7</guid>
-   <pubDate>Sun, 01 Nov 2026 06:00:00 -0500</pubDate><itunes:duration>1784</itunes:duration><itunes:explicit>true</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
  </channel></rss>
